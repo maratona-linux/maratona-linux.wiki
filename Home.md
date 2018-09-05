@@ -45,7 +45,6 @@ global.bombonera.org has address 45.33.4.182
 guy.bombonera.org has address 198.58.113.48
 ```
 
-
 ## Iniciando o Maratona Linux
 
 O Maratona Linux é a distribuição linux oficial utilizada na Maratona de
