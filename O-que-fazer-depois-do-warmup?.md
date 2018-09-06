@@ -5,4 +5,5 @@ Assim que o warmup terminar siga os seguintes procedimentos:
 clean-icpc-on-reboot
 ```
   - Reinicie o computador
-  - Assim que o computador iniciar você já pode deixar a máquina logada como usuário `icpc` e com o browser aberto na tela de login do BOCA
+  - Assim que o computador iniciar você já pode deixar a máquina logada como usuário `icpc` e com o browser aberto na tela de login do BOCA.
+  - Com a sala já sem competidores, distribua os cadernos de prova (três cópias por time) perto do computador do time. Lembre-se que tais cadernos não devem ser tocados/lidos até o horário exato de início da prova.
