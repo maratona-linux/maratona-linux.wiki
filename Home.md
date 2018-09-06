@@ -14,6 +14,8 @@ como um todo, e são elas:
 
 Para facilitar a vida do diretor da sede e do responsável pelos sistemas computacionais, compilamos aqui alguns itens pertinentes:
 
+## Para a sede
+
   * [[O que a sede deve preparar?]]
   * [[O Maratona Linux]]
     * [[Instalação|O Maratona Linux#Instalação]]
@@ -25,5 +27,7 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
     * e antes da competição começar
 
 
+## Para o competidor
 
+  * [[Como submeter uma solução?]]
 
