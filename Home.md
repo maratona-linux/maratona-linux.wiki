@@ -5,6 +5,8 @@ centralizada, i.e, os servidores que controlam as submissões dos códigos dos
 times acontecem em um único servidor controlado pela organização geral da
 competição.
 
+[[/img/infra.jpg|Infra]]
+
 O sistema de correção centralizada traz algumas particularidades ao sistema
 como um todo, e são elas:
   - todas as sedes iniciam pontualmente no mesmo horário (geralmente às
