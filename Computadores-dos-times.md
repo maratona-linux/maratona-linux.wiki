@@ -38,5 +38,3 @@ sudo boca-auth-runs USUARIOSEDE
 
 Os times deverão ter acesso somente ao usuário `icpc`, o login pode ser
 feito com o usuário e senha `icpc` na tela de login do Maratona Linux.
-
-Dentro do usuário
