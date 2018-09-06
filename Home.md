@@ -19,9 +19,7 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
     * [[Instalação|O Maratona Linux#Instalação]]
   * [[Computadores dos times]]
     * [[Habilitando o computador para submissão|Computadores dos times#Habilitando o computador para submissão]]
-    * [[Usuário icpc|Computadores dos times#Usuário `icpc`]]
   * [[Computador do STAFF]]
-    * [[Funções do Staff|Computador do STAFF#Funções do Staff]
   * [[Warmup]]
   * [[O que fazer depois do warmup?]]
     * e antes da competição começar
