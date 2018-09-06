@@ -10,8 +10,7 @@ O sistema de correção centralizada traz algumas particularidades ao sistema
 como um todo, e são elas:
   - todas as sedes iniciam pontualmente no mesmo horário (geralmente às
     14h00 BRT);
-  - o amiente computacional da equipes será sempre com o mesmo sistema, o
-    Maratona Linux;
+  - o ambiente computacional das equipes será sempre com no Maratona Linux;
 
 Para facilitar a vida do diretor da sede e do responsável pelos sistemas computacionais, compilamos aqui alguns itens pertinentes:
 
