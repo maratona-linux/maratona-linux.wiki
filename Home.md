@@ -30,4 +30,5 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
 ## Para o competidor
 
   * [[Como submeter uma solução?]]
+  * [[A internet caiu e agora?]]
 
