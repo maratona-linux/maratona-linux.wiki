@@ -1,5 +1,5 @@
 Assim que o warmup terminar siga os seguintes procedimentos:
-  - Retire os times do ambiente de prova
+  - Retire os times do ambiente de prova (e mantenha controle de entrada da sala).
   - Em cada computador de time, execute como usuário (do linux) `icpc` (ou seja, sem necessidade de trocar de usuário, já que o time já deve estar usando o usuário `icpc`) o seguinte comando no terminal:
 ```Bash
 clean-icpc-on-reboot
