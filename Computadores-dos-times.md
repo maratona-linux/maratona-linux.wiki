@@ -1,7 +1,7 @@
 Cada computador de time deve estar operando com o Maratona Linux em qualquer
 modalidade prevista na seção anterior.
 
-### Habilitando o computador para submissão
+## Habilitando o computador para submissão
 
 Os computadores dos times devem ser habilitados para a submissão de "runs"
 (termo usado para o código que será julgado pela equipe de juízes).
@@ -36,7 +36,12 @@ sudo boca-auth-runs USUARIOSEDE
   **pronto** este computador foi habilitado a permitir submissões pelo time.
   Você deve deslogar do usuário privilegiado `sede-admin`.
 
-### Usuário `icpc`
+### Quantas vezes vou executar o boca-auth-runs?
+
+ - Uma vez em cada máquina;
+ - Recomendamos que seja executado alguns dias antes da competição
+
+## Usuário `icpc`
 
 Os times deverão ter acesso somente ao usuário `icpc`, o login pode ser
 feito com o usuário e senha `icpc` na tela de login do Maratona Linux.
