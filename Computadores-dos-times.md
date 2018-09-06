@@ -34,6 +34,7 @@ sudo boca-auth-runs USUARIOSEDE
 
 + Se o comando retornar que a operação foi feita com sucesso, então,
   **pronto** este computador foi habilitado a permitir submissões pelo time.
+  Você deve deslogar do usuário privilegiado `sede-admin`.
 
 ### Usuário `icpc`
 
