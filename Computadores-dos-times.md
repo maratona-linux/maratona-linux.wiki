@@ -20,7 +20,7 @@ passos:
 + Primeiramente faça login como usuário `sede-admin`
   - a senha é `sede-admin`
   - Note que o Maratona Linux obrigará você a trocar a senha, escolha uma
-    senha que seja difícil de se advinhar e nunca a divulgue para os times.
+    senha que seja difícil de se advinhar e [b]nunca[/b] a divulgue para os times.
 
 + Assim que o login for feito, abra um terminal e execute o comando:
 
