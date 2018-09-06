@@ -2,7 +2,7 @@ Durante a competição os times realizam submissões ao sistema BOCA e algumas d
 
 A sede deverá possuir um computador que:
   - Está conectado na internet
-  - O Browser consegue abrir o endereço: [[https://global.bombonera.org]]
+  - O Browser consegue abrir o endereço: [[https://global.bombonera.org/boca]]
     - E deve-se logar com uma conta do tipo STAFF no BOCA
   - Possua uma impressora conectada
 
