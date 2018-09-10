@@ -25,6 +25,7 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
   * [[Warmup]]
   * [[O que fazer depois do warmup?]]
     * e antes da competição começar
+  * [[A competição]]
   * [[FAQ]]
 
 ## Para o competidor
