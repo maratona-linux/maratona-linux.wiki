@@ -17,4 +17,5 @@ Exemplo para submeter o código `carroagem.cpp`, do problema C, do time `teamtet
 ```Bash
 boca-submit-run teamtete01 Fgi57 C C++11 carroagem.cpp
 ```
-  - certifique-se de que está no mesmo diretório em que o código `carroagem.cpp` se encontra
+  - certifique-se de que está no mesmo diretório em que o código `carroagem.cpp` se encontra, ou passe o caminho completo do arquivo.
+  - no caso de haver internet, a submissão será imediatamente enviada ao servidor e uma confirmação é recebida do envio. No caso de uma queda temporária da internet, a submissão será colocada em uma fila, que é enviada ao servidor assim que a internet estiver disponível.
