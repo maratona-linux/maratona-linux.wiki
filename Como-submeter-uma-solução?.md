@@ -8,7 +8,7 @@ boca-submit-run USUARIOTIME SENHATIME PROBLEMA LINGUAGEM ARQUIVOFONTE
 USUARIOTIME e SENHATIME login e senha do seu time
 PROBLEMA refere-se a letra do problema que será feita a submissão (e.g. A, B, C, etc).
 LINGUAGEM é a linguagem (a lista de linguagens válidas aparece na tela da equipe no firefox dentro do BOCA).
-ARQUIVOFONTE é o arquivo fonte da solução. O nome do arquivo fonte não deve conter espaços (e alguns caracteres especiais também não são aceitos).
+ARQUIVOFONTE é o arquivo fonte da solução. O nome do arquivo fonte não deve conter espaços (e alguns caracteres especiais, por exemplo aspas, cifrão, barras, também não são aceitos).
 
 Se você executar o comando sem os parâmetros ele explicará na tela como deve
 ser feito a passagem de parâmetros.
