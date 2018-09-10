@@ -9,3 +9,5 @@ Quando o comando acima não retornar submissões pendentes, significa de que ela
 ```Bash
 boca-submit-oldlist
 ```
+
+Você pode verificar na interface web do BOCA a lista de submissões que chegaram no servidor, na aba `Runs` (obviamente a internet deve estar funcionando para tal).
