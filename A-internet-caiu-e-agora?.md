@@ -10,4 +10,4 @@ Quando o comando acima não retornar submissões pendentes, significa de que ela
 boca-submit-oldlist
 ```
 
-Você pode verificar na interface web do BOCA a lista de submissões que chegaram no servidor, na aba `Runs` (obviamente a internet deve estar funcionando para tal).
+Você pode verificar na interface web do BOCA a lista de submissões que chegaram no servidor, na aba `Runs` (obviamente a internet deve estar funcionando para tal). No caso de uma falha temporária de internet, pode levar alguns minutos até que tudo apareça devidamente no servidor (isso não afeta o horário da submissão, não se preocupe).
