@@ -2,4 +2,8 @@ A competição... momento importante e decisivo para as equipes.
 
 No Brasil todas sedes, sem exceção, iniciam às 14h00 pelo horário de Brasília com acesso ao mesmo ambiente.
 
-No local de prova devem permanecer somente os membros dos times e o grupo de STAFF local. Os _coaches_ não devem ter contato com as equipes neste momento. 
+No local de prova garantir que:
+ - esteja presente somente os membros das equipes;
+ - nenhum time esteja portando equipamentos eletrônicos, tais como, celulares, relógios, calculadoras, tocadores de música...;
+ - os _coaches_ não tenham contato com os times;
+ - os times não peguem os cadernos de prova até o horário de início.
