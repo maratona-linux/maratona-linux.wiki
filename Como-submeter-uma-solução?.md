@@ -13,9 +13,9 @@ ARQUIVOFONTE é o arquivo fonte da solução. O nome do arquivo fonte não deve 
 Se você executar o comando sem os parâmetros ele explicará na tela como deve
 ser feito a passagem de parâmetros.
 
-Exemplo para submeter o código `carroagem.cpp`, do problema C, do time `teamtete01` e senha `Fgi57`:
+Exemplo para submeter o código `bonde.cpp`, do problema B, do time `teamtete01` e senha `Fgi57`:
 ```Bash
-boca-submit-run teamtete01 Fgi57 C C++11 carroagem.cpp
+boca-submit-run teamtete01 Fgi57 B C++14 bonde.cpp
 ```
-  - certifique-se de que está no mesmo diretório em que o código `carroagem.cpp` se encontra, ou passe o caminho completo do arquivo.
+  - certifique-se de que está no mesmo diretório em que o código `bonde.cpp` se encontra, ou passe o caminho completo do arquivo.
   - no caso de haver internet, a submissão será imediatamente enviada ao servidor e uma confirmação é recebida do envio. No caso de uma queda temporária da internet, a submissão será colocada em uma fila, que é enviada ao servidor assim que a internet estiver disponível.
