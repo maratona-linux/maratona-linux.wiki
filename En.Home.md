@@ -1,4 +1,4 @@
-# Computational System for the ICPC Competitions
+# Computational System for the ICPC Latam Competitions
 
 When the competition happens in a centralized multi-site manner, that is,
 servers that manage the submissions of code from teams are all in the
