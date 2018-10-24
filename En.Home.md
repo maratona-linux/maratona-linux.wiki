@@ -15,7 +15,7 @@ must be adhered to:
 To help the local organisers of a site, we have created here a collection
 of pages detailing some parts of the competition:
 
-## Local site organisers:
+## For the local site organisers:
 
   * [[Of what the local site must take care?]]
   * [[The ICPC Latam/Maratona Linux]]
@@ -29,7 +29,7 @@ of pages detailing some parts of the competition:
   * [[The contest]]
   * [[FAQ]]
 
-## Team member:
+## For the team members:
 
   * [[How to submit the code to a problem?]]
   * [[The internet is down. What now?]]
