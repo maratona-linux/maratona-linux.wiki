@@ -1,1 +1,1 @@
-[Portuguese version](Pt:Home)
+[Portuguese version](Pt.Home)
