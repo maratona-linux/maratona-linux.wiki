@@ -22,7 +22,7 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
   * [[Computadores dos times]]
     * [[Habilitando o computador para submissão|Computadores dos times#Habilitando o computador para submissão]]
   * [[Computador do STAFF]]
-  * [[Warmup - aquecimento]]
+  * [[Warmup (aquecimento)]]
   * [[O que fazer depois do warmup?]]
     * e antes da competição começar
   * [[A competição]]
