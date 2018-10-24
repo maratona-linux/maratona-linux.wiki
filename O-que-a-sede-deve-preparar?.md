@@ -24,7 +24,5 @@ endereços:
 
 ```
 bombonera.org has address 50.116.19.221
-dude.bombonera.org has address 45.33.120.195
 global.bombonera.org has address 45.33.4.182
-guy.bombonera.org has address 198.58.113.48
 ```
