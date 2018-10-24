@@ -29,7 +29,7 @@ of pages detailing some parts of the competition:
   * [[The contest]]
   * [[FAQ]]
 
-## For the team members:
+## To be informed to team members:
 
   * [[How to submit the code to a problem?]]
   * [[The internet is down. What now?]]
