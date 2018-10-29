@@ -1,6 +1,6 @@
 The contest... important decisive moment for the teams.
 
-With a multi-site contest, all sites (no exceptions) start the contest at the very same time. For instance, in Brazil this is often at 14h00 BRT, with access to the very same computational environment.
+With a multi-site contest, all sites (no exceptions) start the contest at the very same time. For instance, during the first phase of the Brazilian competition in September, this is often at 14h00 BRT, with access to the very same computational environment.
 
 It is essential to ensure that in the contest room(s):
  - Only team members (and people from the organisation) are allowed;
