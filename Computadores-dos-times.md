@@ -7,7 +7,11 @@ Os computadores dos times devem ser habilitados para a submissão de "runs"
 (termo usado para o código que será julgado pela equipe de juízes).
 Habilitar o computador é uma operação importante e exige uma senha
 __secreta__, que nenhum time deverá conhecer. Tal senha não é usada
-para mais nada e deve permanecer secreta.
+para mais nada e deve permanecer secreta. **Na versão mais recente da**
+**imagem linux (Maratona-Linux-20181025.ova), a autenticação é feita**
+**durante o primeiro boot, e não é necessária depois. Portanto, se**
+**você está usando tal versão mais recente, por favor ignore os passos**
+**descritos abaixo para autenticar o computador.**
 
 Os computadores podem ser habilitados para submissão antes da competição,
 recomenda-se fazer essa operação poucos dias antes da maratona. E cada
