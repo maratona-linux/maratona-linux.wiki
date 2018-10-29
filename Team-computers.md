@@ -6,9 +6,10 @@ Team computers must be enabled to make submissions (to submit a run,
 as said during these contests) before they are allowed to do so.
 Enabling a computer is a task that must be performed by the local
 site organisation, and requires a site password which must remain
-secret (no team must know that password). In the newest linux image,
-this password is asked during the first boot, and will not be used
-anymore in that computer afterwards.
+secret (no team must know that password). **In the newest linux image,**
+**this password is asked during the first boot, and will not be used**
+**anymore in that computer afterwards. So if you are using the newest**
+**image, you may ignore these instructions to run the scripts.**
 
 Computer can be enabled for submissions any time before the contests,
 but it is recommended that this be done only a couple of days before
