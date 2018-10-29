@@ -12,4 +12,7 @@ O Maratona Linux pode ser iniciado de diversas formas, dentre elas:
   - Boot por Pendrive de 8GB
 
 O download e a explicação de cada arquivo estão no link:
+  https://sourceforge.net/projects/maratona-linux-images/files/20181020-LATAM/
+
+A versão utilizada na primeira fase da maratona da SBC no Brasil foi:
   https://sourceforge.net/projects/maratona-linux-images/files/2018-09-04/
