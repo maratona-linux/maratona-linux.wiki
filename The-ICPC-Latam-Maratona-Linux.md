@@ -15,7 +15,7 @@ The ICPC Latam/Maratona Linux can be installed and/or booted in multiple ways:
     (not recommended, since it is more complicated and prone to issues).
 
 The newest version (to be used from now on) can be found here:
-  *link soon*
+  https://sourceforge.net/projects/maratona-linux-images/files/20181020-LATAM/
 
 The version used in Brazil in September can be found in here:
   https://sourceforge.net/projects/maratona-linux-images/files/2018-09-04/
