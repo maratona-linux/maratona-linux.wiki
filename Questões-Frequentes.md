@@ -1,6 +1,6 @@
 ## Quando devo executar o `boca-auth-runs`?
 
-O `boca-auth-runs` deve ser executado no primeiro boot de uma máquina recém instalada (primeiro boot de um pendrive)
+O `boca-auth-runs` deve ser executado no primeiro boot de uma máquina recém instalada (primeiro boot de um pendrive). Na versão mais recente da imagem, isso é automático no primeiro boot, e o script não precisa ser executado nunca.
 
 ## Quantas vezes preciso executar o `boca-auth-runs`?
 
