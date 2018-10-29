@@ -1,6 +1,6 @@
 A competição... momento importante e decisivo para as equipes.
 
-No Brasil todas sedes, sem exceção, iniciam às 14h00 pelo horário de Brasília com acesso ao mesmo ambiente.
+Na primeira fase do Brasil que acontece em setembro, todas sedes, sem exceção, iniciam às 14h00 pelo horário de Brasília com acesso ao mesmo ambiente.
 
 No local de prova garantir que:
  - esteja presente somente os membros das equipes;
