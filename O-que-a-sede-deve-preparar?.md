@@ -19,10 +19,19 @@ Redes que saiam por proxy ou por algum ambiente de autenticação, não são
 suportados. Pedimos para que a sede converse com a equipe técnica da rede
 para que funcione esses requisitos.
 
-Para o ano de 2018 as máquinas devem ter acesso irrestrito para os seguintes
-endereços:
+Não é necessário bloquear nenhum tráfego na rede dos computadores pois o
+Maratona Linux possui um firewall próprio local, no entanto, se a rede da
+sua sede já possui restrições gerais, verifique se há acesso para os
+endereços listados a seguir.
+
+Para o ano de **2019** as máquinas devem ter acesso irrestrito para os
+seguintes endereços:
 
 ```
-bombonera.org has address 50.116.19.221
-global.bombonera.org has address 45.33.4.182
+nutellaboot.naquadah.com.br has address 159.65.72.180
+boca.naqadah.com.br has address AINDA_NAO_DEFINIDO
 ```
+
+Deve haver permissão de acesso HTTP e HTTPS para toda a faixa do
+*sourceforge.net*, que é composta por diversos espelhos espalhados pelo
+mundo.
