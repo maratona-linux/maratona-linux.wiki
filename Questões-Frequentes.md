@@ -21,7 +21,7 @@ Em testes internos gravamos 6 pendrives para inicializar 80 computadores com uma
  - Conexão de **rede cabeada**
  - Acesso à internet ipv4 seja por um **IP público** ou **NAT**
 
-## O Maratona Linux afeta, de alguma forma, o sistema já instalado no computador?
+## O Maratona Linux modifica, de alguma forma, o sistema já instalado no computador?
 
 Não. O Maratona Linux evita modificar o sistema já instalado no computador. O único uso do disco do computador é para um cache rápido (mais rápido que pendrive e internet) do sistema de arquivos.
 
