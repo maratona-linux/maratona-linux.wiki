@@ -45,5 +45,5 @@ Para citar o Maratona Linux em sua pesquisa, por favor, use a referência abaixo
   pages={416--426},
   year={2019}
 }
-
 ```
+ - [Link para o artigo](https://www.researchgate.net/publication/332247662_Maratona-Linux_um_ambiente_para_a_Maratona_de_Programacao)
