@@ -48,7 +48,6 @@ dd if=bootimg-ml.raw of=/dev/sdX status=progress
  - O pendrive poderá ser removido do computador assim em que as mensagens do
    kernel estiverem correndo na tela
 
-[[img/ml-grub.png]]
 
 ### Deploy em várias máquinas de laboratório                                                                                                                                                         
 
@@ -72,4 +71,4 @@ esta opção:
    - As máquinas clientes farão um round-robin entre as máquinas que estão
      servindo caso você habilite mais de uma máquina com o modo *SeedImage*
  - Para sair do modo *SeedImage*, você deverá pressionar a tecla '**q**' e em
-   seguida deverá ver a mensagem 'removed'
+   seguida deverá ver a mensagem 'removed' e o computador irá reiniciar automaticamente
