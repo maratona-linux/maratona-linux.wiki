@@ -20,3 +20,11 @@ Em testes internos gravamos 6 pendrives para inicializar 80 computadores com uma
  - No mínimo 20GB de espaço livre no disco
  - Conexão de **rede cabeada**
  - Acesso à internet ipv4 seja por um **IP público** ou **NAT**
+
+## O Maratona Linux afeta, de alguma forma, o sistema já instalado no computador?
+
+Não. O Maratona Linux evita modificar o sistema já instalado no computador. O único uso do disco do computador é para um cache rápido (mais rápido que pendrive e internet) do sistema de arquivos.
+
+## O computador da Universidade possui somente Windows instalado, ainda é possível utilizar o Maratona Linux?
+
+Sim. O Maratona Linux procura por partições que possuam ao menos 20GB de espaço livre e ocupa uma pequena porção desse disco para guardar o sistema de arquivos do sistema da Maratona.
