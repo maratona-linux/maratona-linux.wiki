@@ -34,3 +34,16 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
   * [[Como submeter uma solução?]]
   * [[A internet caiu e agora?]]
 
+## Citando o Maratona Linux
+
+Para citar o Maratona Linux em sua pesquisa, por favor, use a referência abaixo:
+```
+@article{morais2019maratona,
+  title={Maratona-Linux: um ambiente para a Maratona de Programa{\c{c}}{\~a}o},
+  author={Morais, Wall Berg and Ribas, Bruno Cesar},
+  journal={Anais do Computer on the Beach},
+  pages={416--426},
+  year={2019}
+}
+
+```
