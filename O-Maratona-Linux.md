@@ -48,7 +48,7 @@ dd if=bootimg-ml.raw of=/dev/sdX status=progress
  - O pendrive poderá ser removido do computador assim em que as mensagens do
    kernel estiverem correndo na tela
 
-[[img/ml-grub.png|Screenshot da tela do GRUB do Maratona Linux]]
+[[img/ml-grub.png]]
 
 ### Deploy em várias máquinas de laboratório                                                                                                                                                         
 
