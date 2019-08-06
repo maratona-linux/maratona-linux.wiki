@@ -11,7 +11,8 @@ O Maratona Linux 2019 funciona somente no metal, ou seja, não há suporte para 
 
 ### Gerando o Pendrive Maratona Linux                                                                                                                                                                
 
- - Faça download da imagem de boot utilizando o link enviado para o e-mail do diretor da sede;
+ - Faça download da imagem de boot utilizando o link enviado para o responsável pelos sistemas da sede;
+   - *este e-mail ainda não foi enviado*
  - Descompacte o arquivo da imagem;
  - Grave o arquivo em um pendrive (todos os dados do pendrive serão
    perdidos), com o comando:
