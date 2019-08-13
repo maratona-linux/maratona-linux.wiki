@@ -43,7 +43,8 @@ dd if=bootimg-ml.raw of=/dev/sdX status=progress
  - Ligue o computador e faça ele iniciar pelo Pendrive (geralmente apertando
    F12 ou F9 a bios abre uma tela de opções de inicialização);
  - A tela de grub do Maratona Linux deve abrir, e você deve escolher a
-   primeira opção;
+   primeira opção:
+    - "**Maratona Linux NutellaBoot - Default**"
  - O sistema fará uma busca pelos discos disponíveis e fará o download do
    resto do sistema;
  - O pendrive poderá ser removido do computador assim em que as mensagens do
