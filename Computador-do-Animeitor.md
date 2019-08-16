@@ -1,4 +1,4 @@
-** este procedimento é OPCIONAL**
+**este procedimento é OPCIONAL**
 
 As sedes que desejarem podem reservar um computador, com o *Maratona Linux*, conectado a um projetor para mostrar o placar animado da competição.
 
