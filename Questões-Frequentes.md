@@ -28,3 +28,10 @@ Não. O Maratona Linux não modifica nenhum arquivo do sistema já instalado no 
 ## O computador da Universidade possui somente Windows instalado, ainda é possível utilizar o Maratona Linux?
 
 Sim. O Maratona Linux procura por partições que possuam ao menos 20GB de espaço livre e ocupa uma pequena porção desse disco para guardar o sistema de arquivos do sistema da Maratona.
+
+## O MaratonaLinux não inicia informando que o Windows não foi desligado completamente
+
+O windows 10 possui uma funcionalidade de *fast boot* em que ele nunca desliga o windows, apenas faz a hibernação do sistema. Quando ele hiberna o sistema de arquivos fica em um estado que não pode ser modificado e para isso o windows deve ser desligado completamente.
+
+Você pode seguir as dicas do site abaixo para realizar o desligamento completo do windows:
+https://www.isumsoft.com/windows-10/2-ways-to-perform-a-full-shutdown.html
