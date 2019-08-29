@@ -14,7 +14,7 @@ Em testes internos gravamos 6 pendrives para inicializar 80 computadores com uma
 
 ## O que é necessário para rodar o Maratona Linux?
 
- - Um computador com suporte a **BOOT UEFI**
+ - Um computador com suporte a **BOOT UEFI** ou **BIOS** (legacy em algumas bios)
  - Opção *secure boot* deve ser **desabilitada**
  - No mínimo 4GB de ram
  - No mínimo 20GB de espaço livre no disco
