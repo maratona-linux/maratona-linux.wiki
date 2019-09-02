@@ -29,7 +29,7 @@ seguintes endereços:
 
 ```
 nutellaboot.naquadah.com.br has address 159.65.72.180
-boca.naqadah.com.br has address AINDA_NAO_DEFINIDO
+global.naquadah.com.br has address 134.209.78.83
 ```
 
 Deve haver permissão de acesso HTTP e HTTPS para toda a faixa do
