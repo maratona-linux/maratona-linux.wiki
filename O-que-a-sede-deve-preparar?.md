@@ -35,3 +35,5 @@ global.naquadah.com.br has address 134.209.78.83
 Deve haver permissão de acesso HTTP e HTTPS para toda a faixa do
 *sourceforge.net*, que é composta por diversos espelhos espalhados pelo
 mundo.
+
+A sede também deve preparar um link alternativo de internet, seja via rede de celular ou outro provedor, para evitar indisponibilidade caso o link principal da universidade caia.
