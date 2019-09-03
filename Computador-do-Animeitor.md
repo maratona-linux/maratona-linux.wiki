@@ -12,6 +12,17 @@ O placar animado serve:
  - Computador com o Maratona Linux
  - Projetor
 
-## Como executar
+## Autenticando o Animeitor
 
-**aguarde**
+- Deve ser iniciada uma máquina com o Pendrive do Maratona Linux
+- No processo de autenticação utilize os códigos enviados para o email do responsável pelos Sistemas
+
+## Executando o Animeitor
+
+- Faça login com o usuário `icpc`
+- Abra um terminal e execute o comando:
+```
+boca-animeitor
+````
+
+Agora você verá o placar animado com os times da sua sede.
