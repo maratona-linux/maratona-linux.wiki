@@ -24,5 +24,13 @@ O placar animado serve:
 ```
 boca-animeitor
 ````
+### Animeitor em Janela
+
+Alguns projetores e monitorem possuem incompatibilidade com a resolução do Animeitor, para isso foi criado uma versão que roda o animeitor em uma janela. Para rodar esta versão execute o comando abaixo:
+
+```
+boca-animeitor-window
+```
+
 
 Agora você verá o placar animado com os times da sua sede.
