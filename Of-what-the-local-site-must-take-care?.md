@@ -20,4 +20,4 @@ nutellaboot.naquadah.com.br has address 159.65.72.180
 global.naquadah.com.br has address 134.209.78.83
 ```
 
-Also sites will need access to the sourceforge.net mirrors, as Maratona-Linux will download big files that are hosted at sourceforge.
+Also sites will need access to the **sourceforge.net** mirrors, as Maratona-Linux will download big files that are hosted at sourceforge.
