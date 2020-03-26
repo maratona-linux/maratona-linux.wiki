@@ -1,0 +1,29 @@
+# Prova Técnica para registro de sede
+
+## Introdução
+
+Para você conseguir ser candidato a sede da Maratona de Programação, deverá entender os requisitos de sistemas computacionais para a sede.
+
+Faça a leitura do [Manual do Diretor de sede](http://maratona.ime.usp.br/manual20.pdf).
+
+O resumo das necessidades computacionais são a garantia de que:
+ - Os computadores façam `boot` por pendrive
+ - Os computadores estejam conectados por CABO (wifi não é suportado)
+ - O acesso à internet deve acontecer por IPv4 seja por IP público ou por NAT
+   - proxy **não** é suportado
+ - O IP deve ser atribuído ao computador por meio do DHCP
+   - IP estático não é suportado
+ - A sua sede deve prover um plano de backup para o acesso à internet caso o link principal falhe
+ - O Maratona Linux deve ser executado no METAL, ou seja, virtuais não são permitidas
+
+## Testando a sua rede
+
+Para que você garanta o funcionamento do ambiente em sua sede, faça o teste abaixo:
+ - Baixe a imagem do [Maratona Linux](https://nutellaboot.naquadah.com.br/ml2020-download/maratona-linux-teste.raw.xz)
+ - Grave esta imagem em um pendrive utilizando o programa [ETCHER](https://www.balena.io/etcher/)
+ - Inicie um computador pelo pendrive
+  - esta imagem fará o download de vários arquivos essenciais e fará o boot do Maratona Linux
+ - Faça login com o usuário `icpc` com a senha `icpc`
+ - Abra um terminal
+ - Execute o comando: `quero-ser-sede`
+   - este comando mostrará uma chave que deve ser colocada no formulário de inscrição da sede
