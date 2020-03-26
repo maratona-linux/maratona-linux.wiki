@@ -16,7 +16,7 @@ O resumo das necessidades computacionais são a garantia de que:
  - A sua sede deve prover um plano de backup para o acesso à internet caso o link principal falhe
  - O Maratona Linux deve ser executado no METAL, ou seja, virtuais não são permitidas
 
-## Testando a sua rede
+## Gerando a prova técnica
 
 Para que você garanta o funcionamento do ambiente em sua sede, faça o teste abaixo:
  - Baixe a imagem do [Maratona Linux](https://nutellaboot.naquadah.com.br/ml2020-download/maratona-linux-teste.raw.xz)
