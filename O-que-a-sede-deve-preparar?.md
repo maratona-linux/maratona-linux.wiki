@@ -12,8 +12,9 @@ A sede deverá configurar:
 
 ### Internet
 
-Os computadores dos competidores devem ter acesso à internet por meio de uma
-conexão roteada por NAT ou IP público com ipv4.
+Os computadores dos competidores devem ter acesso à internet por meio de:
+  - conexão roteada por NAT ou IP público com ipv4.
+  - o IP deve ser disponibilizado por DHCP
 
 Redes que saiam por proxy ou por algum ambiente de autenticação, não são
 suportados. Pedimos para que a sede converse com a equipe técnica da rede
