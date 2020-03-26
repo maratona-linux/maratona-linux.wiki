@@ -10,7 +10,7 @@ O resumo das necessidades computacionais são a garantia de que:
  - Os computadores façam `boot` por pendrive
  - Os computadores estejam conectados por CABO (wifi não é suportado)
  - O acesso à internet deve acontecer por IPv4 seja por IP público ou por NAT
-   - proxy **não** é suportado
+   - proxy, ppp, 802.1x **não** são suportados
  - O IP deve ser atribuído ao computador por meio do DHCP
    - IP estático não é suportado
  - A sua sede deve prover um plano de backup para o acesso à internet caso o link principal falhe
