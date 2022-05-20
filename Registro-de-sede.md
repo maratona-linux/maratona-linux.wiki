@@ -4,7 +4,7 @@
 
 Para você conseguir ser candidato a sede da Maratona de Programação, deverá entender os requisitos de sistemas computacionais para a sede.
 
-Faça a leitura do [Manual do Diretor de sede](http://maratona.ime.usp.br/manual20.pdf). Para um resumo sobre todos os procedimentos computacionais da competição veja a WIKI que preparamos especialmente para isso [[Pt.Home]]
+Faça a leitura do [Manual do Diretor de sede](http://maratona.ime.usp.br/manual22.pdf). Para um resumo sobre todos os procedimentos computacionais da competição veja a WIKI que preparamos especialmente para isso [[Pt.Home]]
 
 O resumo das necessidades computacionais são a garantia de que:
  - Os computadores façam `boot` por pendrive
@@ -19,7 +19,7 @@ O resumo das necessidades computacionais são a garantia de que:
 ## Gerando a prova técnica
 
 Para que você garanta o funcionamento do ambiente em sua sede, faça o teste abaixo:
- - Baixe a imagem do [Maratona Linux](https://nutellaboot.naquadah.com.br/ml2020-download/maratona-linux-teste.raw.xz)
+ - Baixe a imagem do [Maratona Linux](https://sourceforge.net/projects/nutellaboot/files/maratonalinux/icpc2021-latam-tete-bootdisk.raw.gz/download)
  - Grave esta imagem em um pendrive utilizando o programa [ETCHER](https://www.balena.io/etcher/)
  - Inicie um computador pelo pendrive
   - esta imagem fará o download de vários arquivos essenciais e fará o boot do Maratona Linux
