@@ -25,14 +25,6 @@ Maratona Linux possui um firewall próprio local, no entanto, se a rede da
 sua sede já possui restrições gerais, verifique se há acesso para os
 endereços listados a seguir.
 
-Para o ano de **2019** as máquinas devem ter acesso irrestrito para os
-seguintes endereços:
-
-```
-nutellaboot.naquadah.com.br has address 159.65.72.180
-global.naquadah.com.br has address 134.209.78.83
-```
-
 Deve haver permissão de acesso HTTP e HTTPS para toda a faixa do
 *sourceforge.net*, que é composta por diversos espelhos espalhados pelo
 mundo.
