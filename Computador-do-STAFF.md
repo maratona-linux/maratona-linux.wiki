@@ -6,6 +6,8 @@ A sede deverá possuir um computador que:
     - E deve-se logar com uma conta do tipo STAFF no BOCA
   - Possua uma impressora conectada
 
+**Observação**: o computador do staff não deverá realizar o uso do sistema *maratona-linux*, visto que este impede a conexão de impressoras. Ele pode utilizar qualquer sistema operacional, desde que os requisitos acima sejam obedecidos.
+
 ## Quando um time gera atividade para o staff
 
 O time pode gerar atividade para o staff de múltiplas formas: Acertando um problema; Solicitando a impressão de um código; Pedindo Ajuda em Geral. Atividades de staff podem também ser geradas pelo sistema.
