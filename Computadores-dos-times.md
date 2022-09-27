@@ -1,12 +1,9 @@
-Cada computador de time deve estar operando com o Maratona Linux em qualquer
-modalidade prevista na seção anterior.
+Cada computador de time deve estar operando com o *Maratona Linux*.
 
-## Habilitando o computador para submissão
+## Realizando Login no Computador
 
-em atualização para 2019
+Ao utilizar o *Maratona Linux*, os times devem realizar o acesso ao sistema operacional com o usuário `icpc` e senha `icpc`.
+
+**Atenção**: estas credenciais são apenas para acessar o sistema  *Maratona Linux* e diferem das credenciais utilizadas para acessar o sistema *Boca*, em que as submissões serão realizadas.
 
 
-## Usuário `icpc`
-
-Os times deverão ter acesso somente ao usuário `icpc`, o login pode ser
-feito com o usuário e senha `icpc` na tela de login do Maratona Linux.
