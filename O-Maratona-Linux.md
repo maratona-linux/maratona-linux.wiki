@@ -7,12 +7,12 @@ para todos times.
 
 ## Instalação
 
-O Maratona Linux 2019 funciona somente no metal, ou seja, não há suporte para uso virtualizado.                                                                                                                                                                                          
+O Maratona Linux 2022 funciona somente no metal, ou seja, não há suporte para uso virtualizado.                                                                                                                                                                                          
 
 ### Gerando o Pendrive Maratona Linux                                                                                                                                                                
 
  - Faça download da imagem de boot utilizando o link enviado para o responsável pelos sistemas da sede;
-   - O e-mail foi enviado no dia 12 de agosto
+   - O e-mail foi enviado no dia 27 de setembro de 2022
  - Descompacte o arquivo da imagem;
  - Grave o arquivo em um pendrive (todos os dados do pendrive serão
    perdidos), com o comando:
