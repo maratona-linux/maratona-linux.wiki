@@ -33,10 +33,6 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
   * [[A competição]]
   * [[Questões Frequentes]]
 
-## Para o competidor
-
-  * [[Como submeter uma solução?]]
-  * [[A internet caiu e agora?]]
 
 ## Citando o Maratona Linux
 
