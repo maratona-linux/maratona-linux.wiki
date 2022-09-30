@@ -1,7 +1,5 @@
 # ATENÇÃO
 
-ESTA WIKI AINDA ESTÁ DESATUALIZADA, OS PROCEDIMENTOS RELATIVOS À COMPETIÇÃO SERÃO ATUALIZADOS PARA FICAR DE ACORDO COM O ESPERADO EM 2022.
-
 # Sistemas Computacionais da Maratona de Programação
 
 A primeira fase da Maratona de Programação, no Brasil, acontece de forma
