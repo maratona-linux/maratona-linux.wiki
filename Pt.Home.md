@@ -21,7 +21,7 @@ Para facilitar a vida do diretor da sede e do responsável pelos sistemas comput
   * [[O que a sede deve preparar?]]
   * [[O Maratona Linux]]
     * [[Instalação|O Maratona Linux#Instalação]]
-    * [programas disponíveis (Maratona 20.04)](https://github.com/maratona-linux/maratona-linux/wiki/Recursos-do-Maratona-Linux-22.04)
+    * [programas disponíveis (Maratona Linux 22.04)](https://github.com/maratona-linux/maratona-linux/wiki/Recursos-do-Maratona-Linux-22.04)
   * [[Computadores dos times]]
     * [[Habilitando o computador para submissão|Computadores dos times#Habilitando o computador para submissão]]
   * [[Computador do STAFF]]
