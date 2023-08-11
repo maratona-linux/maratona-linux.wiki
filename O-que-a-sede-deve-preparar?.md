@@ -10,6 +10,26 @@ A sede deverá configurar:
     monitores pifam...);
   - 1 computador com impressora configurada (sem o maratona linux)
 
+### Material de escritório
+  - 1 resma de papel A4
+  - Balões coloridos específicos para os seguintes problemas:
+    - A - branco (FFFFFF)
+    - B - preto (000000)
+    - C - vermelho (FF0000)
+    - D - grená (800000)
+    - E - amarelo (FFFF00
+    - F - verde (008000)
+    - G - azul (0000FF)
+    - H - azul marinho (000080)
+    - I - rosa (FF00FF)
+    - J - roxo (800080)
+    - K - verde limão (00FF00)
+    - L - azul claro (00FFFF)
+    - M - prata (C0C0C0)
+    - N - laranja (FF8000)
+    - O - marrom (A3794D)
+> A prova não, necessariamente, conterá 15 problemas.
+
 ### Internet
 
 Os computadores dos competidores devem ter acesso à internet por meio de:
@@ -25,8 +45,6 @@ Maratona Linux possui um firewall próprio local, no entanto, se a rede da
 sua sede já possui restrições gerais, verifique se há acesso para os
 endereços listados a seguir.
 
-Deve haver permissão de acesso HTTP e HTTPS para toda a faixa do
-*sourceforge.net*, que é composta por diversos espelhos espalhados pelo
-mundo.
+#### Link alternativo de internet
 
-A sede também deve preparar um link alternativo de internet, seja via rede de celular ou outro provedor, para evitar indisponibilidade caso o link principal da universidade caia.
+A sede, também, deve preparar um link alternativo de internet, seja via rede de celular ou outro provedor, para evitar indisponibilidade caso o link principal da universidade caia.
