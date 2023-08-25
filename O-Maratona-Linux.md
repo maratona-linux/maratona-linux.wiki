@@ -58,19 +58,11 @@ em todos os computadores, já que a maior parte deve ser baixada
 posteriormente, para isso o sistema possui uma opção de *SEED*, para utilizar
 esta opção:
 
- - Inicie um computador com o pendrive do maratona linux, seguindo os passos
-   anteriores, e no GRUB escolha a terceira opção "**Maratona Linux
-   Nutellaboot - SeedImage**";
- - Durante o processo ele vai baixar as informações da internet e depois de
-   possuir as imagens ele pedirá uma senha para habilitar o SEED de imagens,
-   a senha que está no e-mail;
- - Depois de digitar a senha e teclar enter, você deverá ver a mensagem
-   "Welcome to the pool", assim a máquina estará disponibilizando a imagem
-   dentro de sua rede;
-   - Você poderá iniciar quantas máquinas desejar desta forma
- - Agora basta ligar qualquer computador que ele pegará os informações da
-   máquina que está servindo a imagem;
-   - As máquinas clientes farão um round-robin entre as máquinas que estão
-     servindo caso você habilite mais de uma máquina com o modo *SeedImage*
+ - Abra a página de configuração, configureitor, cujo link foi enviado por e-mail, e marque a opção "SEED IMAGE";
+ - Inicie um computador com o pendrive do Maratona Linux normalmente;
+   - Aguarde até que este computador faça o download de todos os arquivos
+ - Inicie os outros computadores normalmente
+   - Assim que mais computadores tiverem os arquivos eles se tornarão SEEDE
  - Para sair do modo *SeedImage*, você deverá pressionar a tecla '**q**' e em
    seguida deverá ver a mensagem 'removed' e o computador irá reiniciar automaticamente
+ - Quando terminar o deploy você pode desligar na página de configuração a opção "SEED IMAGE"
