@@ -31,6 +31,7 @@ dd if=bootimg-ml.raw of=/dev/sdX status=progress
    virtuais NÃO SÃO SUPORTADAS;
  - Tenha certeza de que existe ao menos 1 partição com no mínimo 20GB
    disponíveis;
+   - podendo ser partições `ext4` ou `ntfs`
  - Um computador com suporte a UEFI, e que tenha a opção *'Secure Boot'*
    desabilitada na BIOS;
  - O computador deve estar conectado por um cabo de rede e deve ser capaz de
