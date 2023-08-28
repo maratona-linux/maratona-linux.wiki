@@ -43,3 +43,13 @@ shutdown /s /f /t 0
 
 Mais informações no site:
 https://www.isumsoft.com/windows-10/2-ways-to-perform-a-full-shutdown.html
+
+### Desabilitando o modo de hibernação do Windows
+- Inicie o computador no Windows
+- Abra um "Command Prompt" em modo administrativo
+- execute o comando abaixo:
+```
+powercfg.exe /hibernate off
+```
+
+Veja as orientações na página da Microsoft: https://learn.microsoft.com/en-us/troubleshoot/windows-client/deployment/disable-and-re-enable-hibernation
