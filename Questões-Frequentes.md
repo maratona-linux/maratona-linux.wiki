@@ -10,7 +10,7 @@ Em testes internos gravamos 6 pendrives para inicializar 80 computadores com uma
 
 ## É possível rodar o Maratona Linux em Máquina Virtual?
 
-**Não**. Em 2019 todas as máquinas deverão ser inicializadas no metal, essencialmente por motivos de segurança.
+**Não**. Desde 2019 todas as máquinas deverão ser inicializadas no metal, essencialmente por motivos de segurança.
 
 ## O que é necessário para rodar o Maratona Linux?
 
@@ -33,5 +33,13 @@ Sim. O Maratona Linux procura por partições que possuam ao menos 20GB de espa�
 
 O windows 10 possui uma funcionalidade de *fast boot* em que ele nunca desliga o windows, apenas faz a hibernação do sistema. Quando ele hiberna o sistema de arquivos fica em um estado que não pode ser modificado e para isso o windows deve ser desligado completamente.
 
-Você pode seguir as dicas do site abaixo para realizar o desligamento completo do windows:
+Para desligar o Windows completamente, siga o seguintes passos:
+ - Inicie o computador no Windows
+ - Abra um "Command Prompt" em modo Administrativo
+ - execute o comando abaixo:
+```
+shutdown /s /f /t 0
+```
+
+Mais informações no site:
 https://www.isumsoft.com/windows-10/2-ways-to-perform-a-full-shutdown.html
