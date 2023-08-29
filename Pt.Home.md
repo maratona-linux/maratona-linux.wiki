@@ -1,5 +1,3 @@
-# ATENÇÃO
-
 # Sistemas Computacionais da Maratona de Programação
 
 A primeira fase da Maratona de Programação, no Brasil, acontece de forma
