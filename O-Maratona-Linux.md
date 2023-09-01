@@ -18,7 +18,7 @@ O Maratona Linux 2023 funciona somente no metal, ou seja, não há suporte para 
    perdidos), com o comando:
 
 ```
-dd if=bootimg-ml.raw of=/dev/sdX status=progress
+dd if=bootimg-ml.raw of=/dev/sdX status=progress; sync
 ```
   
  - substitua o X pela letra que representa o seu pendrive no sistema
