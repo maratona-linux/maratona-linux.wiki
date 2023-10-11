@@ -1,23 +1,42 @@
-With the global system, the site environment is very trivial to
-be installed and configured.
+With centralized configuration, the SITE environment becomes easier to set up, but still requires adjustments.
 
 ### Computers
 
-The local site must have:
-  - 1 computer per team with the ICPC Latam/Maratona Linux;
-  - A few extra computers in case of failure (for instance, computer parts may stop working);
-  - At least 1 computer with access and configured to use a printer (do not use the ICPC Latam/Maratona linux).
+The SITE should configure:
+  - 1 computer per team with the Maratona Linux system;
+  - some backup computers in case of failures (e.g. burnt power supplies, broken monitors);
+  - 1 computer with a configured printer (without Maratona Linux)
+
+### Office supplies
+  - 1 ream of A4 paper
+  - Specific colored balloons for the following problems:
+    - A - white (FFFFFF)
+    - B - black (000000)
+    - C - red (FF0000)
+    - D - maroon (800000)
+    - E - yellow (FFFF00)
+    - F - green (008000)
+    - G - blue (0000FF)
+    - H - navy blue (000080)
+    - I - pink (FF00FF)
+    - J - purple (800080)
+    - K - lime green (00FF00)
+    - L - light blue (00FFFF)
+    - M - silver (C0C0C0)
+    - N - orange (FF8000)
+    - O - brown (A3794D)
+> The exam may not necessarily have 15 problems.
 
 ### Internet
 
-All the computers must have internet access using a connection which is routed through NAT or valid IPv4.
-Sites with local networks behind proxies will not work (if there is a transparent proxy, this can be arranged).
-Therefore we ask each local site to discuss these requirements with the technical personnel of the institution where the competition will take place as soon as possible.
+Competitors' computers must have internet access through:
+  - NAT-routed or publicly IPed connection with IPv4.
+  - The IP address should be provided via DHCP.
 
-For 2019, it is essential that all those computer have full access (no restrictions) to the following servers: 
-```
-nutellaboot.naquadah.com.br has address 159.65.72.180
-global.naquadah.com.br has address 134.209.78.83
-```
+Proxy-based or authentication-based network connections are not supported. We ask the SITE to communicate with the network technical team to meet these requirements.
 
-Also sites will need access to the **sourceforge.net** mirrors, as Maratona-Linux will download big files that are hosted at sourceforge.
+It is not necessary to block any traffic on the computers' network as Maratona Linux has its own local firewall. However, if your SITE's network already has general restrictions, please verify if there is access to the following addresses.
+
+#### Alternative internet link
+
+The SITE should also prepare an alternative internet link, either via a cellular network or another provider, to avoid unavailability in case the university's main link goes down.
