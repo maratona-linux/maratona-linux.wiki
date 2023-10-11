@@ -1,10 +1,7 @@
-Cada computador de time deve estar operando com o *Maratona Linux* em qualquer
-modalidade prevista na seção anterior.
+Each team's computer must be running *Maratona Linux* in any of the modalities mentioned in the previous section.
 
-## Realizando Login no Computador
+## Logging in to the Computer
 
-Ao utilizar o *Maratona Linux*, os times devem realizar o acesso ao sistema operacional com o usuário `icpc` e senha `icpc`.
+When using *Maratona Linux*, teams must log in to the operating system with the username `icpc` and password `icpc`.
 
-**Atenção**: estas credenciais são apenas para acessar o sistema  *Maratona Linux* e diferem das credenciais utilizadas para acessar o sistema *BOCA*, em que as submissões serão realizadas. As credenciais para acesso ao *BOCA* serão fornecidas pela sede em momento oportuno. 
-
-
+**Note**: These credentials are only for accessing the *Maratona Linux* system and are different from the credentials used to access the *BOCA* system, where submissions will be made. The credentials for accessing *BOCA* will be provided by the SITE at the appropriate time.
