@@ -8,7 +8,7 @@ The SITE should configure:
   - 1 computer with a configured printer (without Maratona Linux)
 
 ### Office supplies
-  - 1 ream of A4 paper
+  - 1 ream of A4 paper to handle print requests. The amount of paper depends on the number of teams at a site.
   - Specific colored balloons for the following problems:
     - A - white (FFFFFF)
     - B - black (000000)
