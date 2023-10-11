@@ -7,7 +7,7 @@ Maratona Linux 2023 only works on bare metal, which means there is no support fo
 ### Generating the Maratona Linux USB Drive
 
 - Download the boot image using the link sent to the person responsible for the location's systems.
-  - The email will be sent on August 25, 2023.
+  - The email will be sent on October 12, 2023.
 - Unpack the image file.
 - Write the file to a USB drive (all data on the USB drive will be lost) using the command:
 
