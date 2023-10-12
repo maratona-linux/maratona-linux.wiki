@@ -28,9 +28,3 @@ of pages detailing some parts of the competition:
     * and before the official contest
   * [[The contest]]
   * [[FAQ]]
-
-## To be informed to team members:
-
-  * [[How to submit the code to a problem?]]
-  * [[The internet is down. What now?]]
-
