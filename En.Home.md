@@ -28,3 +28,17 @@ of pages detailing some parts of the competition:
     * and before the official contest
   * [[The contest]]
   * [[FAQ]]
+
+## Citing Maratona Linux
+
+To cite Maratona Linux properly, please, do as below:
+```
+@article{morais2019maratona,
+  title={Maratona-Linux: um ambiente para a Maratona de Programa{\c{c}}{\~a}o},
+  author={Morais, Wall Berg and Ribas, Bruno Cesar},
+  journal={Anais do Computer on the Beach},
+  pages={416--426},
+  year={2019}
+}
+```
+ - [Paper Link](https://www.researchgate.net/publication/332247662_Maratona-Linux_um_ambiente_para_a_Maratona_de_Programacao)
