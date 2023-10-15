@@ -1,2 +1,2 @@
 - [Portuguese version](Pt.Home)
-- [English version](En.Home) - 2018 version, OLD and not related to 2019 instructions
+- [English version](En.Home)
