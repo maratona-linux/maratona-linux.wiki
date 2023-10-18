@@ -40,3 +40,16 @@ It is not necessary to block any traffic on the computers' network as Maratona L
 #### Alternative internet link
 
 The SITE should also prepare an alternative internet link, either via a cellular network or another provider, to avoid unavailability in case the university's main link goes down.
+
+#### Required firewall configuration
+
+Maratona Linux requires that all the contestant machines are able to perform TCP and UDP communication to the following services:
+- a.ntp.br 200.160.0.8
+- b.ntp.br 200.189.40.8
+- c.ntp.br 200.192.232.8
+- a.st1.ntp.br 200.160.7.186
+- b.st1.ntp.br 201.49.148.135
+- c.st1.ntp.br 200.186.125.195
+- d.st1.ntp.br 200.20.186.76
+- gps.ntp.br 200.160.7.193
+- nutellaboot.naquadah.com.br 159.65.72.180
