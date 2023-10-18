@@ -17,7 +17,7 @@ of pages detailing some parts of the competition:
 
 ## For the local site organisers:
 
-  * [[Of what the local site must take care?]]
+  * [[What the local site must provide]]
   * [[The ICPC Latam/Maratona Linux]]
     * [[Installation|The ICPC Latam/Maratona Linux#Installation]]
   * [[Team computers]]
