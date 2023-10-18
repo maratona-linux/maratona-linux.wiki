@@ -4,7 +4,7 @@ With centralized configuration, the SITE environment becomes easier to set up, b
 
 The SITE should configure:
   - 1 computer per team with the Maratona Linux system;
-  - some backup computers in case of failures (e.g. burnt power supplies, broken monitors);
+  - some backup computers in case of failures (e.g. burnt power supplies, broken monitors, broken keyboards or mouses, broken HDDs or SSDs);
   - 1 computer with a configured printer (without Maratona Linux)
 
 ### Office supplies
