@@ -30,11 +30,14 @@ In a multi-site contest, all sites (without exceptions) start the contest simult
 - **10 Minutes Before the Contest**:
   - Unlock the computers via the `hotconfig` site.
   - Teams may log in to the submission system's browser but must not write code or use the computers beyond this point.
+![hotconfig-screenunlock](https://github.com/user-attachments/assets/7ecbacc9-6907-4edb-a013-ecfac2b43aa0)
+
 
 ### Official Start of the Contest
 
 - **Beginning of the Contest**:
   - When the contest starts, teams are allowed to use the computers fully.
+    - Be aware that teams cannot reboot the computer and use another operating system. 
   - Teams may then read the question booklets and begin coding.
 
 ### Additional Guidelines
