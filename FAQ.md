@@ -2,11 +2,24 @@ Can the USB drive with Maratona Linux be removed from the computer?
 
 Yes. After the kernel messages start appearing, the USB drive can be safely removed from the computer.
 
-## How many USB drives with Maratona Linux should be prepared?
+How Many USB Drives with Maratona Linux Should Be Prepared?
 
-With just **1** USB drive, you can boot all the machines in a lab. However, the more USB drives you have and the larger the team, the faster the lab will be set up.
+While it's possible to boot all the machines in a lab with just **1** USB drive, it is strongly recommended to have at least 1 USB drive for each computer. Additionally, ensure that the computers are configured to boot primarily from the USB drive.
 
-In internal tests, we prepared 6 USB drives to boot 80 computers with a team of 6 people (1 USB drive per person).
+### Benefits of Multiple USB Drives
+
+- **Faster Setup**:
+  - The more USB drives you have and the larger your team, the faster the lab will be set up.
+  
+- **Reduced Volunteer Stress**:
+  - Having multiple USB drives and setting up computers to boot from USB first can significantly reduce the stress on the volunteer team, especially in situations like a power outage.
+
+### Example Setup
+
+- **Internal Tests**:
+  - In internal tests, we used 6 USB drives to boot 80 computers with a team of 6 people (1 USB drive per person).
+
+By ensuring that each computer has a dedicated USB drive and is configured to boot from it first, the boot process is streamlined, and you can minimize downtime and logistical challenges during the competition.
 
 ## Is it possible to run Maratona Linux in a Virtual Machine?
 
@@ -17,7 +30,7 @@ In internal tests, we prepared 6 USB drives to boot 80 computers with a team of 
 - A computer with **UEFI** or **BIOS** (legacy on some BIOS) boot support
 - *Secure Boot* option must be **disabled**
 - Minimum of 8GB RAM
-- Minimum of 20GB free disk space
+- Minimum of 25GB free disk space
 - Wired network connection
 - Access to IPv4 internet, either through a **public IP** or **NAT**
 
@@ -27,7 +40,7 @@ No. Maratona Linux does not modify any files of the already installed system on 
 
 ## The University computer only has Windows installed. Can Maratona Linux still be used?
 
-Yes. Maratona Linux looks for partitions with at least 20GB of free space and occupies a small portion of the disk to store the Maratona system file.
+Yes. Maratona Linux looks for partitions with at least 25GB of free space and occupies a small portion of the disk to store the Maratona system file.
 
 ## Maratona Linux fails to start and informs that Windows was not shut down properly.
 
