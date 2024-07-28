@@ -1,9 +1,46 @@
-The contest... important decisive moment for the teams.
+The contest is a crucial and decisive moment for the teams.
 
-With a multi-site contest, all sites (no exceptions) start the contest at the very same time. For instance, during the first phase of the Brazilian competition in September, this is often at 14h00 BRT, with access to the very same computational environment.
+### Unified Start Time
 
-It is essential to ensure that in the contest room(s):
- - Only team members (and people from the organisation) are allowed;
- - No team member may bring in electronic equipment, including but not limited to mobile phones, watches, calculators, music players, etc;
- - _Coaches_ shall not have any contact of any form with the teams during the contest;
- - Teams may not touch the questions' booklet until the precise starting time of the contest.
+In a multi-site contest, all sites (without exceptions) start the contest simultaneously. For example, during the first phase of the Brazilian competition in September, it often starts at 14:00 BRT, with all teams accessing the same computational environment.
+
+### Pre-Competition Room Access
+
+- **30 Minutes Before the Contest**:
+  - Teams are allowed to enter the contest rooms.
+  - However, they are not permitted to interact with the computers until further notice.
+
+### Room Setup and Rules
+
+- **Access Control**:
+  - Only team members and authorized personnel from the organization are allowed in the contest room.
+  
+- **No Electronic Devices**:
+  - Team members may not bring any electronic equipment, including but not limited to:
+    - Mobile phones
+    - Watches
+    - Calculators
+    - Music players
+
+- **Coach Restrictions**:
+  - Coaches must not have any form of contact with the teams during the contest.
+
+### Computer Access Before the Contest
+
+- **10 Minutes Before the Contest**:
+  - Unlock the computers via the `hotconfig` site.
+  - Teams may log in to the submission system's browser but must not write code or use the computers beyond this point.
+
+### Official Start of the Contest
+
+- **Beginning of the Contest**:
+  - When the contest starts, teams are allowed to use the computers fully.
+  - Teams may then read the question booklets and begin coding.
+
+### Additional Guidelines
+
+- **Questions Booklets**:
+  - Distribute the question booklets near the computers.
+  - Ensure the booklets remain untouched until the official start time of the contest.
+
+By following these steps and guidelines, you help ensure a fair and well-organized competition environment for all participants.
