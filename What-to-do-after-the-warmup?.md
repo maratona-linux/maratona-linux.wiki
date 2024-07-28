@@ -14,6 +14,9 @@ As soon as the warmup is over, follow these steps:
        1. Access the system `hoconfig`.
        2. Select all computers in the site.
        3. Execute the `clean-home` procedure.
+![hotconfig-clean-home](https://github.com/user-attachments/assets/7c8dfbaf-ce7f-4678-b084-5e2626f3da96)
+       4. Hit the "Send Command" Button.
+
      - **Method 2: Individually on Each Computer** (only if the first method has issues):
        1. Open a terminal on each computer.
        2. Execute the command as the `icpc` user (no need to change users):
@@ -24,14 +27,13 @@ As soon as the warmup is over, follow these steps:
 
 ### Prepare for the Official Competition
 
-3. **Put Computers in Competition Mode**:
+3. **Put Computers in Wait Mode**:
    - Access the `hotconfig` site.
    - Select all computers.
-   - Mark the relevant option to place them in competition mode.
+   - Select the "Screen Lock".
+![hotconfig-screenlock](https://github.com/user-attachments/assets/1661ad7c-77be-46d1-ab7c-4c1eef37711c)
+   - Hit the "Send Command" Button.
 
-4. **Post-Clean Setup**:
-   - After cleaning and rebooting, ensure the computers are logged in as the `icpc` user.
-   - Open the browser with the BOCA login screen.
 
 ### Distribute Materials
 
