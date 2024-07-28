@@ -8,7 +8,7 @@ In a multi-site contest, all sites (without exceptions) start the contest simult
 
 - **30 Minutes Before the Contest**:
   - Teams are allowed to enter the contest rooms.
-  - However, they are not permitted to interact with the computers until further notice.
+  - However, they are not permitted to interact with the computers until further notice nor read the problems statements. 
 
 ### Room Setup and Rules
 
