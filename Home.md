@@ -27,6 +27,7 @@ of pages detailing some parts of the competition:
   * [[What to do after the warmup?]]
     * and before the official contest
   * [[The contest]]
+  * [[What to do after the warmup?]]
   * [[FAQ]]
 
 ## Citing Maratona Linux
