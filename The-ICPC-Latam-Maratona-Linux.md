@@ -15,7 +15,8 @@ Maratona Linux 2023 only works on bare metal, which means there is no support fo
 
 ### Before Starting a Machine
 
-- Access the the `configureitor` page in order to check basic configuration, such as default keyboard layout and Site Timezone.
+- Access to the `configureitor` page in order to check basic configuration, such as default keyboard layout and Site Timezone.
+- The Access to the `configureitor` and `hotconfig` page are sent in the same e-mail that the image is sent.
 - This page looks like the screenshot below:
 ![image](https://github.com/user-attachments/assets/6d9d7f5b-8e65-4f8d-ba9c-5665f1b16cb6)
 
