@@ -1,8 +1,8 @@
-Can the USB drive with Maratona Linux be removed from the computer?
+## Can the USB drive with Maratona Linux be removed from the computer?
 
 Yes. After the kernel messages start appearing, the USB drive can be safely removed from the computer.
 
-How Many USB Drives with Maratona Linux Should Be Prepared?
+## How Many USB Drives with Maratona Linux Should Be Prepared?
 
 While it's possible to boot all the machines in a lab with just **1** USB drive, it is strongly recommended to have at least 1 USB drive for each computer. Additionally, ensure that the computers are configured to boot primarily from the USB drive.
 
