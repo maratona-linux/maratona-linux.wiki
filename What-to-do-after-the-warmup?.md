@@ -10,8 +10,8 @@ As soon as the warmup is over, follow these steps:
 
 2. **Execute Clean-Home Procedure**:
    - There are two methods to clean the home directories of the computers:
-     - **Method 1: Using hoconfig**:
-       1. Access the system `hoconfig`.
+     - **Method 1: Using hotconfig**:
+       1. Access the system `hotconfig`.
        2. Select all computers in the site.
        3. Execute the `clean-home` procedure.
 ![hotconfig-clean-home](https://github.com/user-attachments/assets/7c8dfbaf-ce7f-4678-b084-5e2626f3da96)
