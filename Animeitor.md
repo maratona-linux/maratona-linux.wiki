@@ -8,7 +8,7 @@ We are not supporting team audio for the 1st phase contest.
 
 ### How do I get the animeitor URL?
 
-Animeitor will be available [https://animeitor.naquadah.com.br]
+Animeitor will be available at <https://animeitor.naquadah.com.br>
 
 ### Should I trust the result of animeitor?
 
