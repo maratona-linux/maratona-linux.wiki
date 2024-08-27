@@ -21,6 +21,7 @@ of pages detailing some parts of the competition:
   * [[The ICPC Latam/Maratona Linux]]
     * [[Installation|The ICPC Latam/Maratona Linux#Installation]]
   * [[Team computers]]
+  * [[Animeitor]]
   * [[Staff computers]]
   * [[Warmup Contest]]
   * [[What to do after the warmup?]]
