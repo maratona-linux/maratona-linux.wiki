@@ -4,7 +4,7 @@
 
 Para você conseguir ser candidato a sede da Maratona de Programação, deverá entender os requisitos de sistemas computacionais para a sede.
 
-Faça a leitura do [Manual do Diretor de sede](https://maratona.sbc.org.br/manual.pdf). Para um resumo sobre todos os procedimentos computacionais da competição veja a WIKI que preparamos especialmente para isso [[Pt.Home]]
+Faça a leitura do [Manual do Diretor de sede](https://maratona.sbc.org.br/manual.pdf). Para um resumo sobre todos os procedimentos computacionais da competição veja a WIKI que preparamos especialmente para isso [[Home]]
 
 O resumo das necessidades computacionais são a garantia de que:
  - Os computadores façam `boot` por pendrive
