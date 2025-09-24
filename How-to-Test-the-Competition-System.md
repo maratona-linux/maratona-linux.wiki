@@ -31,7 +31,7 @@ Testing the competition system before the event helps you:
 
 **You will need:**
 - The downloaded `.raw.gz` file
-- A USB stick (at least 16 GB recommended)
+- A USB stick (at least 512 MB recommended)
 - [Etcher](https://www.balena.io/etcher/) (or similar utility)
 
 ### Steps
