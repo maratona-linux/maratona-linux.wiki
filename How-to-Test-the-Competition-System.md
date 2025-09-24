@@ -111,7 +111,7 @@ Testing the competition system before the event helps you:
 
 ## Questions?
 
-Contact your coach or team leader with questions, or visit the [Wiki](https://github.com/maratona-linux/maratona-linux/wiki/) for more information.
+Contact your coach or team leader with questions, or visit the [Wiki](https://github.com/maratona-linux/maratona-linux/wiki/) and our [FAQ](https://github.com/maratona-linux/maratona-linux/wiki/FAQ) for more information.
 
 ---
 
