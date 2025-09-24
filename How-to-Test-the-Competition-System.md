@@ -98,6 +98,10 @@ Testing the competition system before the event helps you:
 - 23” monitor, 1920x1080 resolution
 - Mouse + mouse pad
 - Keyboard with US layout (if possible)
+- A computer with UEFI or BIOS (legacy on some BIOS) boot support
+- Secure Boot option must be disabled
+- Wired network connection (it can be a USB Tethering from your phone)
+- Access to IPv4 internet, either through a public IP or NAT
 
 ---
 
