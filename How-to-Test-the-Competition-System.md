@@ -74,7 +74,7 @@ Testing the competition system before the event helps you:
 ## Resources & Troubleshooting
 
 - Full software list, and extra resources are available here:  
-  [Maratona Linux 24.04 Resources Wiki](https://github.com/maratona-linux/maratona-linux/wiki/Recursos-do-Maratona-Linux-24.04)
+  [Maratona Linux 24.04 Resources Wiki](https://github.com/maratona-linux/maratona-linux/wiki/The-features-of-Maratona-Linux-24.04)
 
 **If you encounter problems:**
 - Try re-downloading or re-flashing the image.
