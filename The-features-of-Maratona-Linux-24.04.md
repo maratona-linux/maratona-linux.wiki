@@ -1,0 +1,72 @@
+# The Features of Maratona Linux 24.04
+
+The Maratona Linux 24.04 is based in the Ubuntu 24.04 LTS, code-named Noble Numbat.
+
+The default Internet browser is Epiphany, also known as GNOME Web. This browser has replaced Firefox due to the migration of the latter to the Snap format in Ubuntu 22.04.
+
+The default screen reader is [Orca](https://help.gnome.org/users/orca/stable/index.html.en), embedded in the GNOME 44 desktop environment. The reader is disabled by default, and it may be enabled at any moment with the command `orca`.
+
+# Native development tools
+
+The compilers, interpreters, static analysers and native debuggers are available in Ubuntu 24.04's repositories.
+
+## IDEs and text editors
+
+- vim 9.1
+- geany 2.0
+	- geany-plugins
+	- geany-plugin-addons
+- emacs 29.3
+- gedit 46.2
+	- gedit-plugins
+- codeblocks 20.03
+	- codeblocks-contrib
+
+## C and C++
+
+- gcc 13.2
+	- gcc-doc
+- gdb 15.0
+- valgrind 3.22
+- cppreference-doc-en-html 20170409
+- manpages-dev 6.7
+
+## Python 3
+
+- python3 3.12.3
+- pyflakes3 3.2.0
+- python3-setuptools 68.1.2
+- python-is-python3 3.11.4
+- pylint 3.0.3
+- python3-doc 3.12.3
+- pypy3 7.3.15
+
+## Java
+
+- openjdk-21-jdk 21.0.8
+- openjdk-21-doc 21.0.8
+
+# Programs unavailable in Ubuntu 24.04's repositories
+
+## Kotlin
+
+- kotlin 2.1.0
+- PDF documentation concerning the Kotlin language in the 2.1.0 version
+
+## IDEs
+
+- Visual Studio Code 1.98.2
+- Pycharm Community 2024.3.3
+- IntelliJ IDEA Community 2024.3.4.1
+- Clion 2024.3.4
+
+## Visual Studio Code's extensions
+
+- formulahendry.code-runner 0.12.2
+- ms-python.python 2025.0.0
+- vscode-cpptools 1.23.6
+- redhat.java 1.40.2025020808 (linux-x64)
+- vscjava.vscode-java-debug 0.58.0
+- vscjava.vscode-java-dependency-0.24.1
+- fwcd.kotlin 0.2.34
+- vscodevim.vim 1.29.0
