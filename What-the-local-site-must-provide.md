@@ -57,4 +57,5 @@ Maratona Linux requires that all the contestant machines are able to perform TCP
 |gps.ntp.br                  |200.160.7.193  |
 | mdpfiles.naquadah.com.br   | is an alias for files.mdp.nyc3.cdn.digitaloceanspaces.com |
 |nutellaboot.naquadah.com.br |159.65.72.180  |
-|global.naquadah.com.br      |to be disclosed |
+|animeitor.naquadah.com.br   | 177.70.23.144 |
+|global.naquadah.com.br      |177.70.23.143 |
