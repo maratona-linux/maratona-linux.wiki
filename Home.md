@@ -32,6 +32,9 @@ of pages detailing some parts of the competition:
 
 ## Citing Maratona Linux
 
+ - [Maratona-Linux: um ambiente para a Maratona de Programação](https://www.researchgate.net/publication/332247662_Maratona-Linux_um_ambiente_para_a_Maratona_de_Programacao)
+ - [Maratona Linux a tale of upgrading from Ubuntu 20.04 to 22.04](https://doi.org/10.48550/arXiv.2510.15263)
+
 To cite Maratona Linux properly, please, do as below:
 ```
 @article{morais2019maratona,
@@ -41,5 +44,14 @@ To cite Maratona Linux properly, please, do as below:
   pages={416--426},
   year={2019}
 }
+
+@misc{santos2025maratonalinuxtaleupgrading,
+      title={Maratona Linux a tale of upgrading from Ubuntu 20.04 to 22.04}, 
+      author={Davi Antônio da Silva Santos and Bruno César Ribas},
+      year={2025},
+      eprint={2510.15263},
+      archivePrefix={arXiv},
+      primaryClass={cs.OS},
+      url={https://arxiv.org/abs/2510.15263}, 
+}
 ```
- - [Paper Link](https://www.researchgate.net/publication/332247662_Maratona-Linux_um_ambiente_para_a_Maratona_de_Programacao)
