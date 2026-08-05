@@ -1,44 +1,48 @@
 As soon as the warmup is over, follow these steps:
 
-### Secure the Contest Room
+### 1. Secure the contest room
 
-1. **Remove Team Members**:
-   - Remove all team members from the contest rooms.
-   - Ensure that access is controlled and restricted to the organization group only.
+- Remove all team members from the contest rooms.
+- Ensure that access is controlled and restricted to the organization group only.
 
-### Clean the Home Directory
+### 2. Reset the machines with **Pre-contest**
 
-2. **Execute Clean-Home Procedure**:
-   - There are two methods to clean the home directories of the computers:
-     - **Method 1: Using hotconfig**:
-       1. Access the system `hotconfig`.
-       2. Select all computers in the site.
-       3. Execute the `clean-home` procedure.
-![hotconfig-clean-home](https://github.com/user-attachments/assets/7c8dfbaf-ce7f-4678-b084-5e2626f3da96)
-       4. Hit the "Send Command" Button.
+The `hotconfig` page has a single button that prepares the machines for the official contest. In one shot it:
 
-     - **Method 2: Individually on Each Computer** (only if the first method has issues):
-       1. Open a terminal on each computer.
-       2. Execute the command as the `icpc` user (no need to change users):
-   
-       ```bash
-       clean-home-now
-       ```
+- **cleans the home directories** (erases everything the teams did during the warmup),
+- **locks the screens** (the machines wait for the contest),
+- **resets the editor counters**, and
+- **enables the firewall**.
 
-### Prepare for the Official Competition
+Steps:
 
-3. **Put Computers in Wait Mode**:
-   - Access the `hotconfig` site.
-   - Select all computers.
-   - Select the "Screen Lock".
-![hotconfig-screenlock](https://github.com/user-attachments/assets/1661ad7c-77be-46d1-ab7c-4c1eef37711c)
-   - Hit the "Send Command" Button.
+1. Open the `hotconfig` page (same email as the `configureitor` link).
+2. Click **Select all** — or click individual machine cards to pick a subset.
+3. Click **Pre-contest**:
 
+![hotconfig — the pre-contest button](img/hotconfig-precontest-button.png)
 
-### Distribute Materials
+4. The confirmation explains what will happen and asks you to **type the number of machines** — this action erases the teams' work, so there is no one-click way to trigger it by accident:
 
-5. **Distribute Question Booklets**:
-   - Place three copies of the question booklets near each team’s computer.
-   - Ensure these booklets remain untouched until the official competition begins. 
+![hotconfig — pre-contest confirmation](img/hotconfig-precontest.png)
 
-By following these steps, you can ensure that the competition environment is properly reset and ready for the official contest.
+The screens stay locked until you unlock them shortly before the contest starts (see [[The contest]]).
+
+#### Alternative: doing each step by hand
+
+The individual buttons are still there — **Clean home**, **Lock screen**, **Reset editor counters** — if you prefer to run the steps separately, on all machines or on a subset:
+
+![hotconfig — machines panel](img/hotconfig-overview.png)
+
+And if a specific machine cannot be reached from the panel, you can clean it locally: open a terminal on that machine and run, as the `icpc` user:
+
+```bash
+clean-home-now
+```
+
+### 3. Distribute materials
+
+- Place three copies of the problem booklets near each team's computer.
+- Ensure the booklets remain untouched until the official competition begins.
+
+By following these steps, the competition environment is properly reset and ready for the official contest.

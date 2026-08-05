@@ -1,49 +1,54 @@
 The contest is a crucial and decisive moment for the teams.
 
-### Unified Start Time
+### Unified start time
 
-In a multi-site contest, all sites (without exceptions) start the contest simultaneously. For example, during the first phase of the Brazilian competition in September, it often starts at 14:00 BRT, with all teams accessing the same computational environment.
+In a multi-site contest, all sites (without exception) start the contest simultaneously. For example, during the first phase of the Brazilian competition in September, it often starts at 14:00 BRT, with all teams accessing the same computational environment.
 
-### Pre-Competition Room Access
+### Pre-contest room access
 
-- **30 Minutes Before the Contest**:
+- **30 minutes before the contest**:
   - Teams are allowed to enter the contest rooms.
-  - However, they are not permitted to interact with the computers until further notice nor read the problems statements. 
+  - They are not permitted to interact with the computers until further notice, nor to read the problem statements.
+  - The screens are locked at this point — they were locked by the **Pre-contest** button right after the warmup (see [[What to do after the warmup?]]), and each machine shows the team's name on its lock screen.
 
-### Room Setup and Rules
+### Room setup and rules
 
-- **Access Control**:
+- **Access control**:
   - Only team members and authorized personnel from the organization are allowed in the contest room.
-  
-- **No Electronic Devices**:
+
+- **No electronic devices**:
   - Team members may not bring any electronic equipment, including but not limited to:
     - Mobile phones
     - Watches
     - Calculators
     - Music players
+  - The machines themselves watch for USB devices: connecting a flash drive or a phone raises an immediate, audible alert on the `hotconfig` panel, with the machine and the team identified — and the alert stays until a staff member dismisses it.
 
-- **Coach Restrictions**:
-  - Coaches must not have any form of contact with the teams during the contest.
+### Computer access before the contest
 
-### Computer Access Before the Contest
+- **10 minutes before the contest**:
+  - Select all machines on the `hotconfig` page and click **Unlock screen**:
 
-- **10 Minutes Before the Contest**:
-  - Unlock the computers via the `hotconfig` site.
+![hotconfig — lock and unlock buttons](img/hotconfig-lock-unlock.png)
+
   - Teams may log in to the submission system's browser but must not write code or use the computers beyond this point.
-![hotconfig-screenunlock](https://github.com/user-attachments/assets/7ecbacc9-6907-4edb-a013-ecfac2b43aa0)
 
+### Official start of the contest
 
-### Official Start of the Contest
+- When the contest starts, teams are allowed to use the computers fully.
+  - Teams cannot reboot the computer into another operating system — the machine only boots Maratona Linux while the contest image is active.
+- Teams may then read the problem booklets and begin coding.
 
-- **Beginning of the Contest**:
-  - When the contest starts, teams are allowed to use the computers fully.
-    - Be aware that teams cannot reboot the computer and use another operating system. 
-  - Teams may then read the question booklets and begin coding.
+### During the contest
 
-### Additional Guidelines
+- The `hotconfig` page shows every machine live: online state, memory use, locked screens, and USB alerts. Keep it open in the staff room.
 
-- **Questions Booklets**:
-  - Distribute the question booklets near the computers.
-  - Ensure the booklets remain untouched until the official start time of the contest.
+![hotconfig — machines panel](img/hotconfig-overview.png)
+
+### Additional guidelines
+
+- **Problem booklets**:
+  - Distribute the booklets near the computers.
+  - Ensure they remain untouched until the official start time.
 
 By following these steps and guidelines, you help ensure a fair and well-organized competition environment for all participants.

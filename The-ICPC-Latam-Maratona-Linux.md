@@ -1,64 +1,89 @@
-The use of Maratona Linux is mandatory in all locations in Brazil. This system has mechanisms that try to ensure the same conditions for all teams.
+The use of Maratona Linux is mandatory in all locations in Brazil. The system boots over the network and has mechanisms that try to ensure the same conditions for all teams.
+
+## How it works, in one paragraph
+
+Machines boot from a small USB drive. The drive downloads the operating system from the contest server on every boot, so every site always runs the same, up-to-date environment — there is nothing to install on the machines and nothing to update by hand. Each site gets two web pages to manage its machines: the `configureitor` (settings that apply to every machine of the site) and the `hotconfig` (live view and commands during the contest). The links, with the access tokens included, are sent by email to the person responsible for the site's systems.
 
 ## Installation
 
-Maratona Linux 2023 only works on bare metal, which means there is no support for virtualized use.
+Maratona Linux only works on bare metal — virtualized use is not supported.
 
-### Generating the Maratona Linux USB Drive
+### Requirements
 
-- Download the boot image using the link sent to the person responsible for the location's systems.
-  - The email will be sent on July 29, 2024.
-- Unpack the image file.
-- Write the file to a USB drive (all data on the USB drive will be lost) using the [ETCHER](https://etcher.balena.io/) program
-  - This program writes the image to a USB drive without modifying the contents of the image
-  - If you do feel comfortable, you may use the `dd` command under Linux or Mac to write the image 
+- A computer with UEFI support and **Secure Boot disabled** in the firmware setup.
+- At least one partition with a minimum of **25 GB** free (`ext4` or `ntfs`). The system uses it as cache and for the persistent home.
+- A wired network connection with DHCP. (Wireless is possible as a fallback — see below — but the cable is strongly recommended.)
 
-### Before Starting a Machine
+### Generating the Maratona Linux USB drive
 
-- Access to the `configureitor` page in order to check basic configuration, such as default keyboard layout and Site Timezone.
-- The Access to the `configureitor` and `hotconfig` page are sent in the same e-mail that the image is sent.
-- This page looks like the screenshot below:
-![image](https://github.com/user-attachments/assets/6d9d7f5b-8e65-4f8d-ba9c-5665f1b16cb6)
+Open the `configureitor` page (link sent by email) and scroll to **Boot USB drive for this room**:
 
-- It is important that you configure the correct timezone and chooses the default keyboard layout, most sites uses the default regional keyboard layout
-  - The recommended keyboard layout is the American US, in order to match to what the teams will encounter at the PdA
+![configureitor — the boot USB drive section](img/configureitor-usb.png)
 
-### Starting a Machine with Maratona Linux
+There are two ways to prepare a drive:
 
-#### Now that you have a USB drive with the environment, you will need:
+1. **Generic image + configuration file** — download the *USB drive image* (the same for every site) and write it to the drive; then copy the downloaded `nutellaboot.conf` (already filled in with your site's id and key) into the drive. The drive is a plain FAT partition, readable and editable on Windows, macOS and Linux.
+2. **Ready-made image** — download the image already configured for your site and just write it. Nothing to copy afterwards; it only works for your site.
 
-- The system MUST, necessarily, start directly on bare metal, that is, virtual environments are NOT SUPPORTED.
-- Make sure there is at least 1 partition with a minimum of 25GB available.
-  - Partitions can be `ext4` or `ntfs`.
-- A computer with UEFI support, and the *'Secure Boot'* option disabled in the BIOS.
-- The computer must be connected with a network cable and be capable of receiving an IP through DHCP.
+To write the image use [Etcher](https://etcher.balena.io/) (it writes the image without modifying it), or `dd` on Linux/macOS if you are comfortable with it — the exact command, with the right file name, is shown on the page.
 
-#### To start:
+All data on the USB drive is lost when the image is written.
 
-- Turn off the computer. If the computer has Windows 10, you should shut down the computer while holding the *shift* key, so Windows performs a complete shutdown (*full shutdown*).
-- Turn on the computer and make it boot from the USB drive (usually by pressing F12 or F9, the BIOS opens a screen with boot options).
-- The Maratona Linux grub screen should appear, and you should choose the first option:
-  - "**Maratona Linux NutellaBoot - Default**"
+### Wireless network on the USB drive (optional)
 
-![image](https://github.com/user-attachments/assets/14d3644c-9737-4a3e-b142-39ed28ae0080)
+Sites that cannot run a cable to every machine can put their wifi networks on the drive. Open the drive on any computer and edit the file `wifi.conf` — one network per line, with a **TAB** between the fields:
 
+```
+network-name	password
+open-network-name
+hidden-network	password123	hidden
+```
 
-- The system will search for available disks and download the rest of the system.
-- The USB drive can be removed from the computer as soon as the kernel messages are running on the screen.
+- The separator must be a TAB, not spaces (network names may contain spaces).
+- WPA passwords have 8 to 63 characters. If the length is wrong, the boot screen warns you and skips that network.
+- An open network is just the name, nothing after it.
+- A hidden network needs the word `hidden` in the third field.
+- Editing the file on Windows is safe — line endings and stray spaces are cleaned up at boot.
 
-### Deploying to Multiple Lab Machines
+The machine still tries the cable first when one is connected; without a cable it goes straight to wifi. The same file also configures the wireless of the running system, so the machines stay connected after boot. If the connection fails, the boot screen explains why (wrong password, network not found, etc.) — it even shows the password length and a short fingerprint so you can check what was typed without exposing it.
 
-A location with multiple computers may have problems installing the environment on all computers, as most of it needs to be downloaded later. For this, the system has a *SEED* option. To use this option:
+A cable is still the recommended setup for contest rooms: it is faster and one less thing to fail.
 
-- Open the configuration page, "configureitor," whose link was sent by email, and check the option "SEED IMAGE."
-![image](https://github.com/user-attachments/assets/e602eba0-d528-4292-bf31-fcb4a4dc069b)
+### Before starting the machines
 
-- Start a computer with the Maratona Linux USB drive normally.
-  - Wait until this computer downloads all the files.
-- Start the other computers normally.
-  - As more computers have the files, they will become SEEDs.
-- To exit *SeedImage* mode, you should press the 'q' key and then see the message 'removed,' and the computer will restart automatically.
-- When you finish the deployment, you can turn off the "SEED IMAGE" option on the configuration page.
-- If, for some reason, there are multiple dead SEED ip address registered for your site, you may reset the SEED list by choosing the "reset seed" at the configureitor site, as shown below:
-![image](https://github.com/user-attachments/assets/619dd07d-dbc2-4676-b609-8a85bf8137bf)
+Open the `configureitor` and review the settings that apply to every machine of your site — default keyboard layout, time zone, screen language:
 
+![configureitor — image settings](img/configureitor-overview.png)
+
+- Set the correct **time zone** for your site.
+- Choose the **keyboard layouts** — the first one in the list is the default. Most sites use their regional layout; the American (US) layout matches what finalists find at the World Finals.
+- Fields marked *"Set by the contest organization"* are fixed for everyone and cannot be changed by the site.
+
+Settings take effect on the next boot of each machine.
+
+### Starting a machine
+
+- Turn the computer off completely. If it has Windows, shut it down while holding *Shift* so Windows performs a full shutdown — otherwise the disk stays locked and Maratona Linux cannot use it.
+- Turn it on and boot from the USB drive (usually F12 or F9 opens the firmware boot menu).
+- The Maratona Linux GRUB menu appears. Choose the first option — it is selected automatically after a few seconds:
+
+![GRUB menu](img/grub-menu.png)
+
+- The system finds a local disk, downloads the rest of the environment and boots into the contest desktop.
+- **The USB drive can be removed as soon as the screen says so** ("YOU CAN REMOVE THE USB DRIVE NOW") — early in the boot. One drive can start the whole room, machine after machine.
+
+### Deploying to multiple lab machines
+
+A room with many computers would download many copies of the same system. To avoid that, one machine can serve the image to the others on the local network:
+
+- In the `configureitor`, set **Seed the image (P2P)** to *Yes*:
+
+![configureitor — seed the image](img/configureitor-seed.png)
+
+- Boot one machine and let it download everything.
+- Then boot the others: they will download most of the system from the machines that already have it, and become seeds themselves.
+- The machines currently seeding appear at the bottom of the `configureitor` page, with a countdown:
+
+![configureitor — seeders list](img/configureitor-seeders.png)
+
+- When the deployment is done, set the option back to *No*. Seeds that go away expire from the list by themselves after a few minutes — no manual cleanup is needed.
