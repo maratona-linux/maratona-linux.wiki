@@ -56,6 +56,7 @@ Maratona Linux requires that all the contestant machines are able to perform TCP
 |d.st1.ntp.br                |200.20.186.76  |
 |gps.ntp.br                  |200.160.7.193  |
 |files.mdp.naquadah.com.br   | 177.70.23.147 |
-|nutellaboot.naquadah.com.br |159.65.72.180  |
+|nutellaboot.mdp.naquadah.com.br | 179.127.15.205  |
 |animeitor.naquadah.com.br   | 177.70.23.144 |
 |global.naquadah.com.br      |177.70.23.143 |
+|moj.naquadah.com.br         |177.70.23.195|
