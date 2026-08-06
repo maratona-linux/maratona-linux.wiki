@@ -39,13 +39,20 @@ hidden-network	password123	hidden
 ```
 
 - The separator must be a TAB, not spaces (network names may contain spaces).
+- The network must be **WPA2 or WPA3 with a shared password (PSK)** — the kind where everyone types the same password. Networks with individual login (802.1X / "enterprise", such as **eduroam**) do **not** work.
 - WPA passwords have 8 to 63 characters. If the length is wrong, the boot screen warns you and skips that network.
 - A hidden network needs the word `hidden` in the third field.
 - Editing the file on Windows is safe — line endings and stray spaces are cleaned up at boot.
 
-The machine still tries the cable first when one is connected; without a cable it goes straight to wifi. The same file also configures the wireless of the running system, so the machines stay connected after boot. If the connection fails, the boot screen explains why (wrong password, network not found, etc.) — it even shows the password length and a short fingerprint so you can check what was typed without exposing it.
+The machine still tries the cable first when one is connected; without a cable it goes straight to wifi. The same file also configures the wireless of the running system, so wifi works both for booting **and** for the whole contest. If the connection fails, the boot screen explains why (wrong password, network not found, etc.) — it even shows the password length and a short fingerprint so you can check what was typed without exposing it.
 
-A cable is still the recommended setup for contest rooms: it is faster and one less thing to fail.
+Things to keep in mind when planning wifi:
+
+- **The file is read at boot.** Write `wifi.conf` before the machines are started; a network added afterwards only takes effect on the next boot. For that reason, **keep an emergency network in the file at all times**: if something goes wrong during the contest, you just start an access point with that name and password — no USB drive rewriting, no reboot marathon.
+- **Use good access points.** A contest room means many simultaneous clients; consumer-grade equipment saturates and every machine suffers unwanted latency.
+- **Phone hotspots have low client limits**, even on expensive phones. If tethering is your backup plan, count on **one phone for every 5 to 8 machines** and check what your model's specification says about the limit.
+
+A cable is still the recommended setup for contest rooms: it is faster and one less thing to fail. Treat wifi as the backup.
 
 ### Before starting the machines
 
