@@ -35,13 +35,11 @@ Sites that cannot run a cable to every machine can put their wifi networks on th
 
 ```
 network-name	password
-open-network-name
 hidden-network	password123	hidden
 ```
 
 - The separator must be a TAB, not spaces (network names may contain spaces).
 - WPA passwords have 8 to 63 characters. If the length is wrong, the boot screen warns you and skips that network.
-- An open network is just the name, nothing after it.
 - A hidden network needs the word `hidden` in the third field.
 - Editing the file on Windows is safe — line endings and stray spaces are cleaned up at boot.
 
