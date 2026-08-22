@@ -85,10 +85,10 @@ A room with many computers would download many copies of the same system. To avo
 
 ![configureitor — seed the image](img/configureitor-seed.png)
 
-- Boot one machine and let it download everything.
-- Then boot the others: they will download most of the system from the machines that already have it, and become seeds themselves.
-- The machines currently seeding appear at the bottom of the `configureitor` page, with a countdown:
+- Boot one machine and let it download everything. It then stops at a **SEEDING** screen and holds its own boot there, serving the image to the room, with a live report (requests answered, machines served, data sent). This is by design: seeding only works while the machine is still booting — once the contest system is up, its firewall blocks the other machines.
+- Boot the others: they download most of the system from the seeding machines. The first ones to finish also become seeders and hold at the same screen, up to the **Seeder limit** configured in the `configureitor` (4 by default) — machines past the limit just boot normally.
+- To release a seeding machine so it finishes booting, either press **ENTER** on it, or remove it from the seeders list at the bottom of the `configureitor` page — it notices within a minute and continues on its own:
 
 ![configureitor — seeders list](img/configureitor-seeders.png)
 
-- When the deployment is done, set the option back to *No*. Seeds that go away expire from the list by themselves after a few minutes — no manual cleanup is needed.
+- When the deployment is done, set the option back to *No* and release the remaining seeders. Seeds that go away expire from the list by themselves after a few minutes — no manual cleanup is needed.
