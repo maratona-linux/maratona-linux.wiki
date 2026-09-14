@@ -1,122 +1,102 @@
-Why Test?
+# How to Test the Competition System
 
-Testing the competition system before the event helps you:
-- Get comfortable with the environment used in the contest
-- Make sure all team members can use the provided tools and editors
-- Check for hardware and compatibility issues early
+## Why test
 
----
+The contest runs on Maratona Linux 24.04, based on Ubuntu 24.04. Every team computer boots it from a USB drive.
 
-## The Competition Environment
+Test the system before the contest. You will:
 
-- The official contest system is **Maratona Linux 24.04**, **based on Ubuntu 24.04**.
-- This system contains all programming languages and tools needed for the ICPC-LATAM.
+- Learn the editors and the tools of the contest environment.
+- Find hardware problems while there is time to fix them. Examples: Secure Boot, a disk that Windows left locked, a wifi card without driver.
 
----
+## What you get
 
-## Download the Official Test Image
+The practice image boots the same environment as the contest, with one difference: the practice image has free access to the internet. On contest day, the firewall allows only the contest systems.
 
-> 🟢 **All teams are strongly encouraged to test the competition system in advance.**
+## Download the practice image
 
-- Download the latest, official system image here:  
-  [https://mdpfiles.naquadah.com.br/mlbootimages/maratonalinux-bootdisk-25tete.raw.gz](https://mdpfiles.naquadah.com.br/mlbootimages/maratonalinux-bootdisk-25tete.raw.gz)
+Download the file from this link:
 
-**Note:**  
-- This is a *testing* image with unrestricted Internet access (unlike the contest day environment).
-- You can freely use this image to practice and explore.
+https://files.mdp.naquadah.com.br/mlbootimages/26icpclatamtest-935dda16.img.gz
 
----
+The file has about 205 MB. It writes 400 MB to the USB drive.
 
-## How to Create a Bootable USB Drive
+The image is already configured for the practice site. You do not edit any file after you write it. The only optional step is the wifi configuration below.
 
-**You will need:**
-- The downloaded `.raw.gz` file
-- A USB stick (at least 512 MB recommended)
-- [Etcher](https://www.balena.io/etcher/) (or similar utility)
+## Write the USB drive
 
-### Steps
+You need a USB drive of 1 GB or more. The procedure erases all data on the drive.
 
-1. **Decompress the Image (Optional)**  
-   Some flashing tools accept `.gz` files directly; if not, extract the `.raw` file first:
-   ```sh
-   gunzip maratonalinux-bootdisk-25tete.raw.gz
-   ```
+**With Etcher (Windows, macOS, Linux):**
 
-2. **Open Etcher**
-   - Download and install [Etcher](https://www.balena.io/etcher/) if you don't have it.
+1. Download and install [Etcher](https://etcher.balena.io/).
+2. Select the `.img.gz` file. Etcher accepts the compressed file.
+3. Select the USB drive.
+4. Click Flash.
 
-3. **Select the Image**
-   - Pick the `.raw` file (or `.raw.gz` if Etcher supports it).
+**With the command line (Linux, macOS):**
 
-4. **Select Your USB Drive**
-   - Insert your USB stick and choose it in Etcher.
+```
+zcat 26icpclatamtest-935dda16.img.gz | sudo dd of=/dev/sdX bs=4M status=progress oflag=sync
+```
 
-5. **Flash the Image**
-   - Click "Flash!" and wait for the process to finish.
+Replace `/dev/sdX` with your USB drive. Check the device name two times. A wrong device name destroys a disk.
 
----
+## Configure the wifi network
 
-## Booting the Test System
+At home, wifi is the usual connection. A wired connection also works and needs no configuration.
 
-1. **Insert the USB Stick**  
-   Plug the prepared USB drive into the target computer.
+Note: the boot reads the wifi configuration from the USB drive. Do this step before you boot.
 
-2. **Restart and Boot from USB**  
-   Use your PC's boot menu to select the USB drive as the boot device.  
-   (This usually involves pressing a key like `F12`, `F10`, `Esc`, or similar right after powering on.)
+1. Plug the USB drive into any computer. The drive shows one partition. Windows, macOS and Linux can open it.
+2. Open the file `wifi.conf` in the root of the drive with a text editor.
+3. Add one line for each wifi network. Put a TAB between the fields:
 
-3. **Explore the Environment**
-   - Test programming languages, editors, and network access.
-   - Try compiling and submitting sample code if possible.
+```
+my-home-network	my-password
+hidden-network	password123	hidden
+```
 
----
+Rules for the file:
 
-## Resources & Troubleshooting
+- The separator is a TAB, not spaces.
+- The network must use WPA2 or WPA3 with a shared password. The password has 8 to 63 characters.
+- Networks with individual login, such as eduroam, do not work.
+- For a hidden network, write `hidden` in the third field.
+- A phone hotspot is a normal wifi network. Put its name and password in the file. You do not need USB tethering.
 
-- Full software list, and extra resources are available here:  
-  [Maratona Linux 24.04 Resources Wiki](https://github.com/maratona-linux/maratona-linux/wiki/The-features-of-Maratona-Linux-24.04)
+The full format is in [[The ICPC Latam/Maratona Linux#Wireless network on the USB drive (optional)]].
 
-**If you encounter problems:**
-- Try re-downloading or re-flashing the image.
-- Test the USB stick on a different computer.
-- Review the hardware requirements below.
+## Boot the practice image
 
----
+1. Shut down the computer completely. On Windows, hold Shift and click Shut down, or run `shutdown /s /t 0` in a command prompt. Without a full shutdown, the disk stays locked and Maratona Linux cannot use it.
+2. Plug the USB drive into the computer.
+3. Turn the computer on and open the firmware boot menu. The key is usually F12, F9 or Esc, pressed right after power on.
+4. Select the USB drive.
+5. In the GRUB menu, select the first option. The menu selects it after a few seconds.
+6. Wait. The system finds a local disk, downloads the rest of the environment and opens the contest desktop. The first boot takes some minutes.
 
-## Hardware Requirements
+You can remove the USB drive when the screen says so. This happens early in the boot.
 
-**Minimum:**
-- Multi-core CPU (2015 or newer; Ryzen 3, Intel Core i3, or better)
-- 8 GB RAM
+If the boot stops on a red screen, read it. Each screen says what the system found and what to do.
 
-**Recommended:**
-- Multi-core CPU (2020 or newer; Ryzen 5, Intel Core i5, or better)
-- 16 GB RAM
+## Requirements
 
-**Other:**
-- SSD with at least 30 GB free
-- 23” monitor, 1920x1080 resolution
-- Mouse + mouse pad
-- Keyboard with US layout (if possible)
-- A computer with UEFI or BIOS (legacy on some BIOS) boot support
-- Secure Boot option must be disabled
-- Wired network connection (it can be a USB Tethering from your phone)
-- Access to IPv4 internet, either through a public IP or NAT
+- A computer with UEFI and Secure Boot disabled in the firmware setup.
+- 8 GB of RAM. 16 GB is better.
+- One partition with 25 GB free, in `ext4` or `ntfs` format. The system uses it as cache and as persistent home. The system does not change other data on the disk.
+- A wifi network with WPA2 or WPA3 and a shared password, or a wired network. Both need access to the internet.
+- Real hardware. The system does not boot in a virtual machine.
 
----
+## Notes
 
-## Important Notes
+- The practice image has free internet access. The contest image does not.
+- The local disk keeps the cache and the home directory. The second boot is faster. Your files survive a reboot. The GRUB menu has an option to clean the home directory.
+- The USB drive updates itself when the organization publishes a new boot version. You do not need to write it again.
+- If the boot fails, write the USB drive again and test on another computer.
 
-- This test image is **for practice purposes**.  
-- On contest day, Internet access and some settings may be different.
-- Practice booting and using the system beforehand to avoid on-site surprises!
+## See also
 
----
-
-## Questions?
-
-Contact your coach or team leader with questions, or visit the [Wiki](https://github.com/maratona-linux/maratona-linux/wiki/) and our [FAQ](https://github.com/maratona-linux/maratona-linux/wiki/FAQ) for more information.
-
----
-
-**Happy training — see you at the competition!** 🚀
+- [[The ICPC Latam/Maratona Linux]]
+- [[FAQ]]
+- [[The features of Maratona Linux 24.04]]

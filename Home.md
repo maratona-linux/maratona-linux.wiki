@@ -30,6 +30,10 @@ of pages detailing some parts of the competition:
   * [[What to do after the contest?]]
   * [[FAQ]]
 
+## For the teams:
+
+  * [[How to Test the Competition System]]
+
 ## Citing Maratona Linux
 
  - [Maratona-Linux: um ambiente para a Maratona de Programação](https://www.researchgate.net/publication/332247662_Maratona-Linux_um_ambiente_para_a_Maratona_de_Programacao)

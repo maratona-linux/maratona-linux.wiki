@@ -31,7 +31,7 @@ By ensuring that each computer has a dedicated USB drive and is configured to bo
 - *Secure Boot* option must be **disabled**
 - Minimum of 8GB RAM
 - Minimum of 25GB free disk space
-- Wired network connection (wifi works as a backup — see the wifi questions below)
+- Wired network connection, or a wifi network with WPA2 or WPA3 and a shared password (see the wifi questions below)
 - Access to IPv4 internet, either through a **public IP** or **NAT**
 
 ## Can the machines boot and run the contest over wifi?
@@ -40,9 +40,13 @@ Yes. Since 2026 the boot USB drive accepts a `wifi.conf` file with the site's wi
 
 A wired connection is still the recommended setup: it is faster and one less thing to fail. Treat wifi as the backup plan.
 
+## Can a team test the system at home before the contest?
+
+Yes. The organization publishes a practice image. It boots the same environment as the contest, with free internet access. Write it to a USB drive, put your home wifi network in `wifi.conf` and boot. The steps are in [[How to Test the Competition System]].
+
 ## Does eduroam (or any wifi with individual login) work?
 
-**No.** The network must be WPA2 or WPA3 with a **shared password (PSK)** — the kind where everyone types the same password. Networks with individual authentication (802.1X / "enterprise", such as eduroam) are not supported.
+**No.** The network must be WPA2 or WPA3 with a **shared password (PSK)**. This is the kind of network where everyone types the same password. Networks with individual authentication (802.1X / "enterprise", such as eduroam) are not supported.
 
 ## Can I add or fix a wifi network after the machines are already running?
 
