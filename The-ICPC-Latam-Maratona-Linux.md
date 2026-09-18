@@ -77,6 +77,59 @@ Settings take effect on the next boot of each machine.
 - The system finds a local disk, downloads the rest of the environment and boots into the contest desktop.
 - **The USB drive can be removed as soon as the screen says so** ("YOU CAN REMOVE THE USB DRIVE NOW") — early in the boot. One drive can start the whole room, machine after machine.
 
+### Booting over the network (PXE), without a USB drive
+
+If your site boots its machines over the network with iPXE, you do not need USB drives. Your network boot server gives three files to each machine: the kernel (`vmlinuz`), the initrd (`initrd.img`) and the `nutellaboot.conf` file of your site.
+
+To prepare the network boot server:
+
+1. Download `nutellaboot.conf` from the `configureitor` page. It is the same file that you copy to a USB drive.
+2. Open the file in a text editor. Find the line `NB_BOOT_KEY`. The text between the quotes is the key of your site.
+3. Download the kernel and the initrd. Replace `<site>` with the id of your site and `<key>` with the key of your site:
+
+   ```
+   curl -fO -H "X-NB-Boot-Key: <key>" https://nutellaboot.mdp.naquadah.com.br/boot/v3/<site>/usbfile/vmlinuz
+   curl -fO -H "X-NB-Boot-Key: <key>" https://nutellaboot.mdp.naquadah.com.br/boot/v3/<site>/usbfile/initrd.img
+   ```
+
+4. Put `vmlinuz`, `initrd.img` and `nutellaboot.conf` on your network boot server.
+5. Use this iPXE script:
+
+   ```
+   #!ipxe
+   dhcp
+   kernel vmlinuz boot=nutellaboot noresume pcie_aspm=off net.ifnames=0 persistenthome=y
+   initrd initrd.img
+   initrd nutellaboot.conf /nutellaboot.conf
+   boot
+   ```
+
+The last `initrd` line must have the second name, `/nutellaboot.conf`. This name tells iPXE to put the file inside the initrd. If the name is not there, the machine cannot find the file. It stops at the `NO CONF` screen and restarts.
+
+The script works in UEFI mode and in BIOS mode. You do not need `initrd=` on the `kernel` line. Use a recent version of iPXE: an old version cannot give a name to an initrd file.
+
+When the machine boots over the network, it does not look for a USB drive. The boot screen says "configuration read from the network boot loader".
+
+The USB drive menu has more options. To use them over the network, change the `kernel` line:
+
+| Option | Change to the `kernel` line |
+|---|---|
+| Clean the home directory | add `cleanhome=y` |
+| Live mode (no persistent home) | replace `persistenthome=y` with `persistenthome=n` |
+| Remove NutellaBoot from the computer | replace `persistenthome=y` with `factoryreset=y` |
+
+Other network boot loaders also work if they can load two initrd files. Put `nutellaboot.conf` in an archive and load the archive as the second initrd:
+
+```
+echo nutellaboot.conf | cpio -o -H newc > nutellaboot.cpio
+```
+
+Keep these points in mind:
+
+- **Keep the files up to date.** A USB drive updates itself when the contest organization publishes a new version. A network boot server does not. When the boot screen shows "the network boot files are out of date", download `vmlinuz` and `initrd.img` again.
+- **Protect the key.** `nutellaboot.conf` contains the key of your site. Keep the file only on the network boot server of the contest rooms. Do not put it on a public web server.
+- If the organization changes the key of your site, download `nutellaboot.conf` again.
+
 ### Deploying to multiple lab machines
 
 A room with many computers would download many copies of the same system. To avoid that, one machine can serve the image to the others on the local network:
