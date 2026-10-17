@@ -3,7 +3,7 @@
 The Maratona Linux 24.04 is based in the Ubuntu 24.04 LTS, code-named Noble Numbat.
 
 
-Mozilla Firefox has returned as the default browser installed using the official PPA. GNOME Web. This browser has been kept as a backup. In previous versions, the latter had replaced Firefox due to the the Snap format introduced in Ubuntu 22.04.
+Mozilla Firefox has returned as the default browser installed using the official PPA. GNOME Web, also known as Epiphany, has been kept as a backup. In previous versions, Epiphany had replaced Firefox due to the the Snap format introduced in Ubuntu 22.04.
 
 The default screen reader is [Orca](https://help.gnome.org/users/orca/stable/index.html.en), embedded in the GNOME 44 desktop environment. The reader is disabled by default, and it may be enabled at any moment with the command `orca`.
 
