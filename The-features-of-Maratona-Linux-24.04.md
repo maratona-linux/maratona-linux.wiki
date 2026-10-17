@@ -75,3 +75,15 @@ The compilers, interpreters, static analysers and native debuggers are available
 - vscjava.vscode-java-dependency-0.27.2
 - fwcd.kotlin 0.2.36
 - vscodevim.vim 1.32.4
+
+
+## Programming documentation
+
+The following packages are available:
+
+- manpages-dev (Linux syscalls and basic functions)
+- gcc-doc (documentation for the GNU compilers, gcc, gobjc, g++)
+- openjdk-21-doc (Java API documentation)
+- python3-doc (Python3 documentation)
+- maratona-cppreference-doc-en-html (C and C++ APIs documentation and examples)
+- maratona-kotlin-doc (Kitlin documentation)
