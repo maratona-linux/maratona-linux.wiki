@@ -29,7 +29,6 @@ The compilers, interpreters, static analysers and native debuggers are available
 	- gcc-doc
 - gdb 15.0
 - valgrind 3.22
-- cppreference-doc-en-html 20170409
 - manpages-dev 6.7
 
 ## Python 3
@@ -49,25 +48,30 @@ The compilers, interpreters, static analysers and native debuggers are available
 
 # Programs unavailable in Ubuntu 24.04's repositories
 
+## Cppreference
+
+- maratona-cppreference-doc
+  - cppreference HTML 20250902
+
 ## Kotlin
 
-- kotlin 2.1.0
-- PDF documentation concerning the Kotlin language in the 2.1.0 version
+- kotlin 2.3.20
+- PDF documentation concerning the Kotlin language in the 2.3.20 version
 
 ## IDEs
 
-- Visual Studio Code 1.98.2
-- Pycharm Community 2024.3.3
-- IntelliJ IDEA Community 2024.3.4.1
-- Clion 2024.3.4
+- Visual Studio Code 1.120.0
+- Pycharm Community 2026.1.1
+- IntelliJ IDEA Community 2026.1.1
+- Clion 2026.1.1
 
 ## Visual Studio Code's extensions
 
 - formulahendry.code-runner 0.12.2
-- ms-python.python 2025.0.0
-- vscode-cpptools 1.23.6
-- redhat.java 1.40.2025020808 (linux-x64)
-- vscjava.vscode-java-debug 0.58.0
-- vscjava.vscode-java-dependency-0.24.1
-- fwcd.kotlin 0.2.34
-- vscodevim.vim 1.29.0
+- ms-python.python 2026.4.0
+- vscode-cpptools 1.32.2
+- redhat.java 1.55.2026051309 (linux-x64)
+- vscjava.vscode-java-debug 0.59.0
+- vscjava.vscode-java-dependency-0.27.2
+- fwcd.kotlin 0.2.36
+- vscodevim.vim 1.32.4
