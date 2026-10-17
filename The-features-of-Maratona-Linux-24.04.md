@@ -85,5 +85,5 @@ The following packages are available:
 - gcc-doc (documentation for the GNU compilers, gcc, gobjc, g++)
 - openjdk-21-doc (Java API documentation)
 - python3-doc (Python3 documentation)
-- maratona-cppreference-doc-en-html (C and C++ APIs documentation and examples)
-- maratona-kotlin-doc (Kitlin documentation)
+- maratona-cppreference-doc-en-html (documentation and examples for C and C++ APIs)
+- maratona-kotlin-doc (Kotlin documentation)
