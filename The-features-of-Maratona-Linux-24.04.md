@@ -7,11 +7,11 @@ Mozilla Firefox has returned as the default browser installed using the official
 
 The default screen reader is [Orca](https://help.gnome.org/users/orca/stable/index.html.en), embedded in the GNOME 44 desktop environment. The reader is disabled by default, and it may be enabled at any moment with the command `orca`.
 
-# Native development tools
+## Native development tools
 
 The compilers, interpreters, static analysers and native debuggers are available in Ubuntu 24.04's repositories.
 
-## IDEs and text editors
+### IDEs and text editors
 
 - vim 9.1
 - geany 2.0
@@ -23,7 +23,7 @@ The compilers, interpreters, static analysers and native debuggers are available
 - codeblocks 20.03
 	- codeblocks-contrib
 
-## C and C++
+### C and C++
 
 - gcc 13.2
 	- gcc-doc
@@ -31,7 +31,7 @@ The compilers, interpreters, static analysers and native debuggers are available
 - valgrind 3.22
 - manpages-dev 6.7
 
-## Python 3
+### Python 3
 
 - python3 3.12.3
 - pyflakes3 3.2.0
@@ -41,31 +41,31 @@ The compilers, interpreters, static analysers and native debuggers are available
 - python3-doc 3.12.3
 - pypy3 7.3.15
 
-## Java
+### Java
 
 - openjdk-21-jdk 21.0.8
 - openjdk-21-doc 21.0.8
 
-# Programs unavailable in Ubuntu 24.04's repositories
+## Programs unavailable in Ubuntu 24.04's repositories
 
-## Cppreference
+### Cppreference
 
 - maratona-cppreference-doc
   - cppreference HTML 20250902
 
-## Kotlin
+### Kotlin
 
 - kotlin 2.3.20
 - PDF documentation concerning the Kotlin language in the 2.3.20 version
 
-## IDEs
+### IDEs
 
 - Visual Studio Code 1.120.0
 - Pycharm Community 2026.1.1
 - IntelliJ IDEA Community 2026.1.1
 - Clion 2026.1.1
 
-## Visual Studio Code's extensions
+### Visual Studio Code's extensions
 
 - formulahendry.code-runner 0.12.2
 - ms-python.python 2026.4.0
