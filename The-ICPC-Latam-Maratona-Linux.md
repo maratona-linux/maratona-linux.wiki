@@ -151,6 +151,10 @@ The installer USB drive is the USB drive of your site with two more entries in t
 | **INSTALAR no disco inteiro** (install on the whole disk, ERASES IT) | Erases the whole disk. The disk gets a boot partition (400 MB), a system partition (`ext4`) and a swap partition (4 GB). You can use it in UEFI mode and in BIOS mode. |
 | **INSTALAR ao lado do Windows ou Linux** (install next to Windows or Linux, UEFI) | Does not change the partitions. You can use it only in UEFI mode. The boot loader goes to the EFI partition. The system uses 30 GB of free space on an `ext4` or `ntfs` partition. If the computer has the two types, the installer uses the `ext4` partition. Maratona Linux becomes the default system. The boot menu shows Windows and the other Linux systems for 10 seconds. |
 
+The boot menu of the installer USB drive has the two install entries after the normal entries:
+
+![Boot menu of the installer USB drive](img/grub-menu-installer.png)
+
 **Install a computer**
 
 1. Start the computer from the installer USB drive. In the boot menu, select the installation entry.
@@ -170,6 +174,16 @@ For the whole disk, you can also set options. Push `e` in the boot menu and add 
 | `nb3disk=sda` | Installs on the disk `sda`. |
 | `nb3swap=8` | Makes a swap partition of 8 GB. The default is 4 GB. |
 | `nb3swap=0` | Makes no swap partition. |
+
+**The boot menu of an installed computer**
+
+A computer with only Maratona Linux (installed on the whole disk) shows the same menu as the USB drive of your site:
+
+![Boot menu of a computer with only Maratona Linux](img/grub-menu-whole-disk.png)
+
+A computer with other systems (installed next to Windows or Linux) shows the entries of Maratona Linux first. Then the menu shows one entry for Windows and one entry for each Linux system. After 10 seconds, the computer starts Maratona Linux. To start another system, select it in the menu:
+
+![Boot menu of a computer with Maratona Linux, Windows and Ubuntu](img/grub-menu-next-to-windows.png)
 
 **After the installation**
 
