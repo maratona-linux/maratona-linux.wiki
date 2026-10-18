@@ -117,6 +117,10 @@ The USB drive menu has more options. To use them over the network, change the `k
 | Clean the home directory | add `cleanhome=y` |
 | Live mode (no persistent home) | replace `persistenthome=y` with `persistenthome=n` |
 | Remove NutellaBoot from the computer | replace `persistenthome=y` with `factoryreset=y` |
+| Install on the whole disk (this erases the disk) | add `nb3install=disco` |
+| Install next to Windows or Linux (UEFI only) | add `nb3install=lado` |
+
+Put the two install options in a separate entry of your iPXE menu. Do not put them in the default entry. Before the computer changes the disk, it asks for `YES`. After the installation, the computer starts from its disk only if the disk comes before the network in the boot order. In UEFI mode, the installer puts its boot entry first. In BIOS mode, change the boot order in the firmware setup. For more information, refer to [Installing on the disk of the computer, without a USB drive](#installing-on-the-disk-of-the-computer-without-a-usb-drive).
 
 Other network boot loaders also work if they can load two initrd files. Put `nutellaboot.conf` in an archive and load the archive as the second initrd:
 
@@ -129,6 +133,61 @@ Keep these points in mind:
 - **Keep the files up to date.** A USB drive updates itself when the contest organization publishes a new version. A network boot server does not. When the boot screen shows "the network boot files are out of date", download `vmlinuz` and `initrd.img` again.
 - **Protect the key.** `nutellaboot.conf` contains the key of your site. Keep the file only on the network boot server of the contest rooms. Do not put it on a public web server.
 - If the organization changes the key of your site, download `nutellaboot.conf` again.
+
+### Installing on the disk of the computer, without a USB drive
+
+You can install the boot files of Maratona Linux on the disk of a computer. After the installation, the computer starts from its disk, without a USB drive. On each start, the computer still gets the system from the contest server. The installation is optional.
+
+**Get the installer USB drive**
+
+1. Open the `configureitor` page and go to **Boot USB drive for this room**.
+2. Find the line **installer USB drive** and click **Generate**. When the image is ready, click **Download**.
+3. Write the image to a USB drive, as you do for the normal drive.
+
+The installer USB drive is the USB drive of your site with two more entries in the boot menu. The default entry is the normal start. The installation starts only when you select one of the two entries:
+
+| Menu entry | What it does |
+|---|---|
+| **INSTALAR no disco inteiro** (install on the whole disk, ERASES IT) | Erases the whole disk. The disk gets a boot partition (400 MB), a system partition (`ext4`) and a swap partition (4 GB). You can use it in UEFI mode and in BIOS mode. |
+| **INSTALAR ao lado do Windows ou Linux** (install next to Windows or Linux, UEFI) | Does not change the partitions. You can use it only in UEFI mode. The boot loader goes to the EFI partition. The system uses 30 GB of free space on an `ext4` or `ntfs` partition. If the computer has the two types, the installer uses the `ext4` partition. Maratona Linux becomes the default system. The boot menu shows Windows and the other Linux systems for 10 seconds. |
+
+**Install a computer**
+
+1. Start the computer from the installer USB drive. In the boot menu, select the installation entry.
+2. The computer connects to the network and gets the files of your site from the contest server. If the server must prepare the files first, the screen tells you to wait.
+3. The screen shows the disk and the changes. Make sure that this is the correct disk.
+4. Type `YES` and push Enter to install. Type `NO` to cancel. If nobody answers in 10 minutes, the computer makes no change and restarts.
+5. The download starts after `YES`. You can go to the next computer.
+6. When the installation is complete, the screen shows `DONE` and the computer restarts. Remove the USB drive.
+7. The first start from the disk downloads the system, as the first start from a USB drive does.
+
+The installer selects an internal disk. It selects an SSD or NVMe disk before a hard disk. It never selects a USB disk, a removable disk or the USB drive that started the computer. If the computer has two disks of the same type, the `CHOOSE` screen shows the two disks. Type the name of the disk (for example, `sda`), and then type `YES`.
+
+For the whole disk, you can also set options. Push `e` in the boot menu and add the option at the end of the `linux` line:
+
+| Option | What it does |
+|---|---|
+| `nb3disk=sda` | Installs on the disk `sda`. |
+| `nb3swap=8` | Makes a swap partition of 8 GB. The default is 4 GB. |
+| `nb3swap=0` | Makes no swap partition. |
+
+**After the installation**
+
+- The disk updates itself, as a USB drive does. When the contest organization publishes new boot files, the computer writes them to its disk and restarts one time.
+- On the whole disk, the installer also removes the firmware boot entries of the systems that were on that disk. The boot entries of other disks do not change.
+- To remove NutellaBoot, start the computer and select **Remover o NutellaBoot deste computador** in the boot menu:
+  - Next to another system: the computer removes the firmware boot entry, the boot files and the downloaded system. The other system becomes the default system again.
+  - On the whole disk: the computer removes the downloaded system and keeps the boot partition. The next start downloads the system again.
+
+**Problems that can occur**
+
+- **Secure Boot:** the boot loader is not signed. Disable Secure Boot in the firmware setup, as for the USB drive. If somebody enables Secure Boot again, the firmware starts Windows and skips Maratona Linux.
+- **BitLocker:** when the boot files change, Windows asks for the BitLocker recovery key on its next start. Keep the key available.
+- **Windows updates:** an update of Windows, or of the GRUB of Ubuntu or Debian, can put the other system first in the firmware boot order. Use the installer again with **INSTALAR ao lado do Windows ou Linux**. This erases nothing.
+- **Next to Windows:** disable Fast Startup in Windows. The partition that keeps the system must not use BitLocker.
+- **Next to Linux:** the installer cannot keep the system on a `btrfs` partition (the Fedora default), on LUKS or on XFS. On these computers, install on the whole disk.
+- **A USB drive that updates itself does not get the installer entries.** The automatic update changes only the kernel and the initrd. To install, use the installer USB drive.
+- **Network boot:** a site that boots over the network can install without a USB drive. Refer to the table in [Booting over the network (PXE), without a USB drive](#booting-over-the-network-pxe-without-a-usb-drive).
 
 ### Deploying to multiple lab machines
 
