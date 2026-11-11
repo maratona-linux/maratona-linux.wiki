@@ -20,6 +20,7 @@ of pages detailing some parts of the competition:
   * [[What the local site must provide]]
   * [[The ICPC Latam/Maratona Linux]]
     * [[Installation|The ICPC Latam/Maratona Linux#Installation]]
+    * [[Disk requirements]]
   * [[Team computers]]
   * [[Animeitor]]
   * [[Staff computers]]

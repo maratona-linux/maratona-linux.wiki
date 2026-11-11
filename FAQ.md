@@ -58,7 +58,7 @@ Even with SEED, ask for a DHCP lease of at least 2 hours.
 - A computer with **UEFI** or **BIOS** (legacy on some BIOS) boot support
 - *Secure Boot* option must be **disabled**
 - Minimum of 8GB RAM
-- Minimum of 25GB free disk space
+- Minimum of 30 GB free disk space, and 10 GB free in the home at the start of the contest (see [[Disk requirements]])
 - Wired network connection, or a wifi network with WPA2 or WPA3 and a shared password (see the wifi questions below)
 - Access to IPv4 internet, either through a **public IP** or **NAT**
 - The **BIOS date and time** set correctly (see "The machine gets an IP but says there is no connection" below)
@@ -180,7 +180,7 @@ No. Maratona Linux does not modify any files of the already installed system on 
 
 ## The University computer only has Windows installed. Can Maratona Linux still be used?
 
-Yes. Maratona Linux looks for partitions with at least 25GB of free space and occupies a small portion of the disk to store the Maratona system file.
+Yes. Maratona Linux looks for a partition with at least 30 GB of free space. It keeps the system files and the home of the team in a folder on that partition, and it does not change the other files. On a Windows partition, the home uses the free space of Windows: keep at least 10 GB free at the start of the contest. See [[Disk requirements]].
 
 ## Maratona Linux fails to start and informs that Windows was not shut down properly.
 

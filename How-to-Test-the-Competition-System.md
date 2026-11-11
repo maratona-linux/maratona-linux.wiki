@@ -84,7 +84,7 @@ If the boot stops on a red screen, read it. Each screen says what the system fou
 
 - A computer with UEFI and Secure Boot disabled in the firmware setup.
 - 8 GB of RAM. 16 GB is better.
-- One partition with 25 GB free, in `ext4` or `ntfs` format. The system uses it as cache and as persistent home. The system does not change other data on the disk.
+- One partition with 30 GB free, in `ext4` or `ntfs` format. The system uses it as cache and as persistent home. The system does not change other data on the disk. See [[Disk requirements]].
 - A wifi network with WPA2 or WPA3 and a shared password, or a wired network. Both need access to the internet.
 - Real hardware. The system does not boot in a virtual machine.
 

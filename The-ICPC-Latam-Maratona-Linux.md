@@ -11,7 +11,7 @@ Maratona Linux only works on bare metal — virtualized use is not supported.
 ### Requirements
 
 - A computer with UEFI support and **Secure Boot disabled** in the firmware setup.
-- At least one partition with a minimum of **25 GB** free (`ext4` or `ntfs`). The system uses it as cache and for the persistent home.
+- At least one partition with a minimum of **30 GB** free (`ext4` or `ntfs`). The system uses it as cache and for the persistent home. At the start of the contest, the home of each team needs **10 GB** free. See [[Disk requirements]].
 - A wired network connection with DHCP. (Wireless is possible as a fallback — see below — but the cable is strongly recommended.)
 
 ### Generating the Maratona Linux USB drive

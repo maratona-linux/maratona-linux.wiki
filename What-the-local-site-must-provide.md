@@ -7,6 +7,8 @@ The SITE should configure:
   - some backup computers in case of failures (e.g. burnt power supplies, broken monitors, broken keyboards or mouses, broken HDDs or SSDs);
   - 1 computer with a configured printer (without Maratona Linux)
 
+Each team computer needs 8 GB of RAM and 30 GB free on one disk partition. At the start of the contest, the home of each team needs 10 GB free. See [[Disk requirements]].
+
 ### Office supplies
   - 1 ream of A4 paper to handle print requests. The amount of paper depends on the number of teams at a site.
   - Specific colored balloons for the following problems:
