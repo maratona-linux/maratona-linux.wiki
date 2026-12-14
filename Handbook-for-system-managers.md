@@ -70,7 +70,7 @@ If the download fails, read the screen. Name-resolution errors or timeouts partw
 
 - [ ] Check the venue's internet early, hours before the lock.
 - [ ] All machines booted and online in hotconfig.
-- [ ] Teams bound to the right machines. Finish any swaps now. In hotconfig: Team, then Bind team.
+- [ ] Teams bound to the right machines. Finish any swaps now. Use a phone and the QR code on each lock screen. See "How do I link the teams to the machines with a phone?" in the [[FAQ]]. The hotconfig Teams tab shows the teams that have no machine.
 - [ ] Spares booted and checked, sticks at hand.
 - [ ] Disk usage normal on every machine.
 - [ ] No phones charging from any machine, spares included.

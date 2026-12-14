@@ -221,6 +221,25 @@ The screen says nothing on the disk was changed. Retry once. If it fails the sam
 
 # Contest day
 
+## How do I link the teams to the machines with a phone?
+
+1. Lock the machines. A locked machine with no team shows a short code (for example `V26A`) and a QR code on the lock screen.
+2. On the staff computer, open hotconfig and click **Phone**. Scan the QR code on the screen with the phone. The phone opens hotconfig in the **Link teams** mode.
+3. On the phone, tap **Scan the machine QR code** and point the camera at the lock screen. If the camera does not work, type the code.
+4. Select the team. The seat comes from the team list. Tap **Link to** and the code.
+
+The lock screen shows the team name after a few seconds. If the name does not show, it shows the next time that the screen locks.
+
+The QR code of the **Phone** button contains the site key. Show it only to the staff. Do not show it on the projector. The QR code on the lock screen does not contain a key.
+
+## Can the lock screen show no code?
+
+Yes. In configureitor, the field **Machine code on the lock screen** has three options:
+
+- **Automatic** (the default): the code shows only when the site has a team list.
+- **Always**: the code shows also when the site has no team list. On the phone, you type the team name.
+- **Never**: the lock screen shows no code and no QR code. A machine with no team shows a generic screen.
+
 ## A compile fails with "No space left on device".
 
 Reboot the machine: that frees the space. If it happens again, move the team to a spare and report it to the organizers, leaving the affected machine on if you can so it can be examined.
