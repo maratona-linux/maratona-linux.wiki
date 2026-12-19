@@ -32,3 +32,7 @@ By following these steps, you can efficiently manage the post-competition period
 - If you need to remove the files Maratona Linux created on the local disks (cache and homes), boot the computer with the USB drive one more time and choose **"Remover o NutellaBoot deste computador (factory reset)"** in the boot menu:
 
 ![GRUB menu with the factory reset option](img/grub-menu.png)
+
+- The `REMOVE?` screen shows what the computer removes. Type `YES` and push Enter to remove. Type `NO` to cancel. If nobody answers in 10 minutes, the computer makes no change and restarts.
+- On a computer with Maratona Linux on the whole disk, in UEFI mode, the USB drive can show the boot menu of the disk. That menu has no entry to remove NutellaBoot. This occurs when the firmware finds the disk before the USB drive.
+- On a computer installed next to Windows or Linux, this also removes the Maratona Linux boot menu. Remove the USB drive when the `REMOVED` screen tells you.

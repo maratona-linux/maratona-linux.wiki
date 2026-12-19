@@ -116,7 +116,7 @@ The USB drive menu has more options. To use them over the network, change the `k
 |---|---|
 | Clean the home directory | add `cleanhome=y` |
 | Live mode (no persistent home) | replace `persistenthome=y` with `persistenthome=n` |
-| Remove NutellaBoot from the computer | replace `persistenthome=y` with `factoryreset=y` |
+| Remove NutellaBoot from the computer (asks for `YES`) | replace `persistenthome=y` with `factoryreset=y` |
 | Install on the whole disk (this erases the disk) | add `nb3install=disco` |
 | Install next to Windows or Linux (UEFI only) | add `nb3install=lado` |
 
@@ -149,7 +149,7 @@ The installer USB drive is the USB drive of your site with two more entries in t
 | Menu entry | What it does |
 |---|---|
 | **INSTALAR no disco inteiro** (install on the whole disk, ERASES IT) | Erases the whole disk. The disk gets a boot partition (400 MB), a system partition (`ext4`) and a swap partition (4 GB). You can use it in UEFI mode and in BIOS mode. |
-| **INSTALAR ao lado do Windows ou Linux** (install next to Windows or Linux, UEFI) | Does not change the partitions. You can use it only in UEFI mode. The boot loader goes to the EFI partition. The system uses 30 GB of free space on an `ext4` or `ntfs` partition. If the computer has the two types, the installer uses the `ext4` partition. Maratona Linux becomes the default system. The boot menu shows Windows and the other Linux systems for 10 seconds. |
+| **INSTALAR ao lado do Windows ou Linux** (install next to Windows or Linux, UEFI) | Does not change the partitions. You can use it only in UEFI mode. The boot loader goes to the EFI partition. The system uses 30 GB of free space on an `ext4` or `ntfs` partition. If the computer has the two types, the installer uses the `ext4` partition. The boot menu shows Maratona Linux, Windows and the other Linux systems. The `configureitor` sets which system starts by default. |
 
 The boot menu of the installer USB drive has the two install entries after the normal entries:
 
@@ -162,8 +162,8 @@ The boot menu of the installer USB drive has the two install entries after the n
 3. The screen shows the disk and the changes. Make sure that this is the correct disk.
 4. Type `YES` and push Enter to install. Type `NO` to cancel. If nobody answers in 10 minutes, the computer makes no change and restarts.
 5. The download starts after `YES`. You can go to the next computer.
-6. When the installation is complete, the screen shows `DONE` and the computer restarts. Remove the USB drive.
-7. The first start from the disk downloads the system, as the first start from a USB drive does.
+6. When the installation is complete, the screen shows `DONE` and the computer restarts. The `DONE` screen also tells which system the boot menu starts and after how many seconds. Remove the USB drive.
+7. The first start from the disk always starts Maratona Linux. It downloads the system, as the first start from a USB drive does.
 
 The installer selects an internal disk. It selects an SSD or NVMe disk before a hard disk. It never selects a USB disk, a removable disk or the USB drive that started the computer. If the computer has two disks of the same type, the `CHOOSE` screen shows the two disks. Type the name of the disk (for example, `sda`), and then type `YES`.
 
@@ -177,21 +177,42 @@ For the whole disk, you can also set options. Push `e` in the boot menu and add 
 
 **The boot menu of an installed computer**
 
-A computer with only Maratona Linux (installed on the whole disk) shows the same menu as the USB drive of your site:
+A computer with only Maratona Linux (installed on the whole disk) shows Maratona Linux and the entry **opções avançadas (advanced options)**:
 
 ![Boot menu of a computer with only Maratona Linux](img/grub-menu-whole-disk.png)
 
-A computer with other systems (installed next to Windows or Linux) shows the entries of Maratona Linux first. Then the menu shows one entry for Windows and one entry for each Linux system. After 10 seconds, the computer starts Maratona Linux. To start another system, select it in the menu:
+A computer with other systems (installed next to Windows or Linux) shows Maratona Linux first. Then the menu shows one entry for Windows, one entry for each Linux system and the entry **opções avançadas (advanced options)**. To start another system, select it in the menu:
 
 ![Boot menu of a computer with Maratona Linux, Windows and Ubuntu](img/grub-menu-next-to-windows.png)
+
+The entry **opções avançadas (advanced options)** has the options to clean the home directory and to start in live mode:
+
+![The advanced options of the boot menu](img/grub-menu-advanced.png)
+
+The boot menu of an installed computer has no entry to remove NutellaBoot. A student can select that entry by accident. To remove NutellaBoot, use the USB drive of your site (refer to "After the installation").
+
+In the `configureitor`, the line **Boot menu of a computer installed on the disk** opens two fields:
+
+| Field | Values |
+|---|---|
+| What the boot menu starts by itself | **Maratona Linux** (the default): each start goes to Maratona Linux. **The last system chosen in the menu**: for a shared lab. After a person selects Maratona Linux, each restart goes back to Maratona Linux, also a restart from the contest console. After a person selects Windows, the computer starts Windows again. **The other system (Windows or Linux)**: the computer starts Windows, or the first Linux system if there is no Windows. Maratona Linux starts only when a person selects it. A restart from the contest console and the automatic update also go to the other system. Do not use this value during a contest. |
+| Boot menu time | **10**, **30** or **60 seconds** (the default is 10 seconds). **Wait for a choice (no countdown)**: the computer stops at the menu on each start, also after a restart from the contest console. A person must select the system. |
+
+- A change in the `configureitor` goes to the computer when it starts Maratona Linux. The boot menu uses the change on the next start.
+- On a computer installed on the whole disk, only the time applies. The computer has only Maratona Linux.
+- The USB drive of your site does not change. Its menu starts Maratona Linux after 10 seconds.
+- A computer installed before December 2026 keeps its old boot menu. This menu has the entry to remove NutellaBoot, and the two fields do not apply to it. To get the new menu on a computer next to another system, use the installer again with **INSTALAR ao lado do Windows ou Linux**. This erases nothing.
 
 **After the installation**
 
 - The disk updates itself, as a USB drive does. When the contest organization publishes new boot files, the computer writes them to its disk and restarts one time.
 - On the whole disk, the installer also removes the firmware boot entries of the systems that were on that disk. The boot entries of other disks do not change.
-- To remove NutellaBoot, start the computer and select **Remover o NutellaBoot deste computador** in the boot menu:
-  - Next to another system: the computer removes the firmware boot entry, the boot files and the downloaded system. The other system becomes the default system again.
+- To remove NutellaBoot, start the computer from the USB drive of your site and select **Remover o NutellaBoot deste computador** in the boot menu:
+  - The `REMOVE?` screen shows the folders, the boot files and the firmware boot entry that the computer removes.
+  - Type `YES` and push Enter to remove. Type `NO` to cancel. If nobody answers in 10 minutes, the computer makes no change and restarts.
+  - Next to another system: the computer removes the firmware boot entry, the boot files and the downloaded system. Remove the USB drive when the `REMOVED` screen tells you. The other system becomes the default system again.
   - On the whole disk: the computer removes the downloaded system and keeps the boot partition. The next start downloads the system again.
+  - On the whole disk, in UEFI mode, the USB drive can show the boot menu of the disk. That menu has no entry to remove NutellaBoot. This occurs when the firmware finds the disk before the USB drive. The installer USB drive has the same problem on these computers.
 
 **Problems that can occur**
 
