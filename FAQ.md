@@ -253,5 +253,16 @@ Move the team to a spare. Spares should be booted on the contest network that mo
 ## Can a team test the system at home before the contest?
 
 Yes. The organization publishes a practice image. It boots the same environment as the contest, with free internet access. Write it to a USB drive, put your home wifi network in `wifi.conf` and boot. The steps are in [[How to Test the Competition System]].
+
+## Does VS Code have Copilot or an AI chat?
+
+No. The AI features of VS Code are off. VS Code opens without the "Sign in" window of Copilot, without the chat and without the empty side bar on the right. VS Code still asks if you trust the authors of a folder.
+
+A machine gets these settings when it boots. Then they go into the home when the home is cleaned. A home that was not cleaned after that boot does not have them yet. Use **Clean home** or **Pre-contest** in the `hotconfig`.
+
+## A program asks to create or unlock a keyring.
+
+The home of the contestant has a keyring with no password. It is never locked, so programs that save a password, such as VS Code, use it without a question. Like the VS Code settings, the keyring goes into the home when the home is cleaned, after the machine boots. If a machine asks for a keyring password, clean its home.
+
 .
 No firewall rules are needed on the machines themselves; Maratona Linux has its own firewall. The host list is for sites whose network restricts outbound traffic.
